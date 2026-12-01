@@ -6,6 +6,46 @@ Rules for this file:
 - Anonymous aggregates only. Never names, phone numbers, emails, street addresses tied to a person, or anything that could identify a lead. This folder is published with the site.
 - Counts are people unless the line says views. Sources: Follow Up Boss property events (Zillow and IDX) for Ricky's leads and the PorchLight team pond, Netlify form counts, Google Search Console and Analytics numbers already used in the brief.
 - These are signals for deciding what to write, never numbers to publish on the site.
+- Entries from 2026-12-01 on split Ricky's own leads and team pond leads: each count reads total (own N, pond N).
+
+## Ricky's website picks
+
+None yet.
+
+## 2026-12-01 (Tue)
+
+Scope: 394 leads checked (own: Ricky's 300 most recently active; pond: 94 team pond leads from the last 120 days); 44 browsed San Diego County homes in the last 14 days (own 12, pond 32).
+
+Where they are looking (people browsing each ZIP, last 14 days):
+- 91977 Spring Valley: 8 (own 1, pond 7)
+- 92105 City Heights: 7 (own 1, pond 6)
+- 92114 Encanto and Skyline: 6 (own 2, pond 4)
+- 91950 National City: 6 (own 1, pond 5)
+- 91911 Chula Vista (southwest): 6 (own 1, pond 5)
+- 92115 College Area near SDSU: 6 (own 0, pond 6)
+- 92071 Santee: 5 (own 2, pond 3)
+- 91942 La Mesa: 5 (own 1, pond 4)
+- 91910 Chula Vista: 5 (own 1, pond 4)
+- 92154 Otay Mesa and San Ysidro: 5 (own 1, pond 4)
+- 92040 Lakeside: 4 (own 1, pond 3)
+- 92021 El Cajon (east): 4 (own 1, pond 3)
+
+What they want (for sale home views in San Diego County, last 14 days):
+- Price: $500K to $750K 55 views (own 26, pond 29); $1M to $1.5M 37 (own 5, pond 32); $750K to $1M 37 (own 13, pond 24); under $500K 30 (own 5, pond 25); $1.5M to $2M 8 (own 2, pond 6); $2M plus 5 (own 0, pond 5).
+- Size: 4 bed 101 views (own 34, pond 67); 3 bed 90 (own 27, pond 63); 5 bed or more 41 (own 5, pond 36); 2 bed 27 (own 11, pond 16); 1 bed 9 (own 2, pond 7).
+- Buy vs rent: 19 people looked only at homes for sale (own 7, pond 12), 5 only at rentals (own 1, pond 4), 24 at both (own 5, pond 19).
+
+Hottest patterns today:
+- Renters weighing a first purchase stay the biggest group, mostly 3 and 4 bed homes in Spring Valley, City Heights and the South Bay.
+- Investor style browsing of large bedroom count homes near SDSU (College Area) continues, compared against rents.
+- Out of area interest worth a referral angle: north Dallas suburbs (Texas), plus Orange County and Long Beach.
+
+Website (from the brief):
+- Google Search Console Nov 22 to 28: 89 impressions across query rows, 0 clicks, average spot about 74 (was about 78). "homes for sale in city heights" 15 impressions at spot 47 (was 52).
+- Analytics Nov 24 to 30: 3 visitors (11 the week before), 5 sessions.
+- Netlify: no new form submissions since Sun Nov 29.
+
+Website idea shown on the brief: none
 
 ## 2026-11-30 (Mon)
 
