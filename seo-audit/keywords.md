@@ -81,9 +81,14 @@ Note, 2026-11-01: unqualified "Del Mar" results mix in Del Mar in San Jose and D
 
 | Query | Intent | Our page | Our position | Top results (type) | PAA captured | Source | Last checked |
 |---|---|---|---|---|---|---|---|
-| Poway homes for sale | Buy | poway.html | | | | | |
-| Poway real estate agent | Local | poway.html | | | | | |
-| Poway Unified homes | Living | poway.html | | | | | |
+| Poway homes for sale | Buy | poway.html | Not in top 20 | Homes.com, Redfin, Compass (portal and brokerage listing pages) | None | Web search (approximate) | 2026-12-01 |
+| Poway real estate agent | Local | poway.html | Not in top 20 | HomeLight, Agent Pronto, Ramsey, RealEstateAgents.com, HomeGuide (directories); one Compass agent profile | None | Web search (approximate) | 2026-12-01 |
+| Poway Unified homes | Living | poway.html | Not checked this run | | | | 2026-12-01 |
+| Poway housing market 2026 / Poway median home price | Market | poway.html | Not in top 20 | Zillow, PropertyShark, Houzeo, Redfin, Trulia, RealtyTrac (portals and data sites) | Median price, buyer or seller market (answered 2026-12-01) | Web search (approximate) | 2026-12-01 |
+| Living in Poway pros and cons | Living | poway.html | Not in top 20 | AreaVibes, a local Compass agent blog, Redfin, Homes.com local guide, moving company guides | None new | Web search (approximate) | 2026-12-01 |
+| Poway vs Rancho Bernardo | Comparison | poway.html, rancho-bernardo.html | Not in top 20 | A local Compass agent blog (92064 vs 92128), eXp guide, Redfin, Niche | Backlog | Web search (approximate) | 2026-12-01 |
+| Poway fire hazard zone insurance | Rules | poway.html | Not in top 20 | City of Poway fire zone pages (government), CAL FIRE map PDF, insurer and portal blogs | Is Poway in a fire hazard zone (answered 2026-12-01) | Web search (approximate) | 2026-12-01 |
+| any Poway query | | poway.html | 1 impression at 9 | | | GSC | 2026-11-01 to 2026-11-28 |
 
 ## Encinitas (encinitas.html)
 
@@ -94,6 +99,10 @@ Note, 2026-11-01: unqualified "Del Mar" results mix in Del Mar in San Jose and D
 | Encinitas short term rental rules | Rules | encinitas.html | | | | | |
 
 ## Other areas
+
+| Query | Intent | Our page | Our position | Top results (type) | PAA captured | Source | Last checked |
+|---|---|---|---|---|---|---|---|
+| homes for sale in city heights | Buy | city-heights.html | 53.2 (30 impressions) | Redfin neighborhood pages, Homes.com (portals) | What do homes cost in City Heights (answered 2026-12-01) | GSC 2026-11-01 to 2026-11-28; web search | 2026-12-01 |
 
 Add a section per area as it comes up in the rotation, using the phase 2 query families.
 
@@ -150,6 +159,45 @@ Source label: GA4.
 | Leads (thank-you.html or guide-download.html page views) | 0 | No form leads in the window |
 | Key events configured | thank_you, guide_download, phone_click, text_click, calendly_click, calendly_booked, all added 2026-11-08, counted once per event | thank_you and guide_download come from page views of thank-you.html and guide-download.html; the other four are sent by GTM-TD52K2JX; the template key events close_convert_lead, qualify_lead and purchase also exist and nothing on the site sends them |
 | Top pages by views | / 105, /index.html 39, about 13, listing 5, sales 5 | |
+
+## Search Console, Bing and Analytics, 2026-12-01
+
+Windows: 2026-11-01 to 2026-11-28, prior 2026-10-04 to 2026-10-31. GA4 data starts 2026-10-21, so its prior window is only 2026-10-21 to 2026-10-31.
+
+| Query or page | Clicks | Impressions | Avg position | Source | Window |
+|---|---|---|---|---|---|
+| Site total | 7 | 332 | 64.4 (CTR 2.1%) | GSC | 2026-11-01 to 2026-11-28 |
+| Site total, prior 28 days | 2 | 86 | 25.1 (CTR 2.3%) | GSC | 2026-10-04 to 2026-10-31 |
+| 16046-summer-sage-rd.html | 4 | 19 | 6.5 | GSC | current (prior 0, 28, 9.9) |
+| Home page | 2 | 25 | 5.4 | GSC | current (prior 2, 26, 6.0) |
+| carmel-valley.html | 1 | 3 | 46.7 | GSC | current |
+| normal-heights.html | 0 | 59 | 83.9 | GSC | current |
+| downtown-san-diego.html | 0 | 38 | 73.7 | GSC | current |
+| city-heights.html | 0 | 35 | 50.3 | GSC | current |
+| mission-beach.html | 0 | 32 | 88.0 | GSC | current |
+| neighborhoods.html | 0 | 26 | 59.3 | GSC | current |
+| home-value.html | 0 | 15 | 85.3 | GSC | current |
+| poway.html | 0 | 1 | 9 | GSC | current |
+| "homes for sale in city heights" (city-heights.html) | 0 | 30 | 53.2 | GSC | current |
+| "real estate normal heights" (normal-heights.html) | 0 | 28 | 86.7 | GSC | current |
+| "homes for sale in normal heights" (normal-heights.html) | 0 | 22 | 85.3 | GSC | current |
+| "houses in mission beach" (mission-beach.html) | 0 | 21 | 90.3 | GSC | current |
+| "best suburbs near san diego" (relocation-guide.html) | 0 | 2 | 21 | GSC | current |
+| Desktop / mobile / tablet | 4 / 3 / 0 | 239 / 87 / 6 | 67.8 / 53.2 / 91.5 | GSC | current |
+| Sitemap | 47 submitted, 0 errors, last downloaded 2026-11-26 | | | GSC | 2026-12-01 |
+| Any query or page | 0 | 0 | n/a | Bing | daily totals zero 2026-10-22 to 2026-11-29; no query or page rows |
+| Pages in Bing index | 26 on 2026-11-29 (1 on 2026-10-31, 10 on 2026-11-15) | | | Bing crawl stats | 2026-12-01 |
+| Sessions, rickyheidt.com only | 84 (18 engaged); 127.0.0.1 22, localhost 3, netlify.app preview 1 excluded | | | GA4 | 2026-11-01 to 2026-11-28 |
+| Bot like (0 engaged): Glenview 22, Council Bluffs 18, Ashburn 4, (not set) 1 | 45 | | | GA4 | same |
+| San Diego city | 16 sessions (12 engaged) | | | GA4 | same |
+| Direct | 61 (3 engaged) | | | GA4 | same |
+| Organic Search google | 12 (10 engaged) | | | GA4 | same |
+| Referral tagassistant.google.com | 6 (4 engaged) | | | GA4 | Tag Assistant testing |
+| Organic Social ig / m.facebook.com | 2 (1) / 2 (0) | | | GA4 | same |
+| Organic Bing, AI assistant referrals | 0 | | | GA4 | same |
+| Landing pages | / 74 (13 engaged), listing 6 (4), home-value 1, neighborhoods 1, (not set) 2 | | | GA4 | same |
+| Lead events | phone_click 2 and calendly_click 1, all from tagassistant.google.com sessions on /; 0 real | | | GA4 | same |
+| Prior window sessions | 70 (8 engaged): Direct 68, Organic Search 2 | | | GA4 | 2026-10-21 to 2026-10-31 |
 
 ## Search Console, Bing and Analytics, 2026-11-15
 

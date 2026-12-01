@@ -29,7 +29,7 @@ Market numbers on the neighborhood pages state the month and the source next to 
 - [Del Mar (92014)](https://rickyheidt.com/del-mar.html): October 2026 market snapshot, short term rental permits, coastal permits, schools and a Del Mar or Solana Beach comparison.
 - [Solana Beach (92075)](https://rickyheidt.com/solana-beach.html): October 2026 market snapshot, short term rental rules, the COASTER station, schools and a Solana Beach or Del Mar comparison.
 - [Rancho Santa Fe (92067, 92091)](https://rickyheidt.com/rancho-santa-fe.html): October 2026 market snapshot for both ZIPs, the Covenant and architectural review, fire hazard and defensible space, property tax dates and schools.
-- [Poway (92064)](https://rickyheidt.com/poway.html)
+- [Poway (92064)](https://rickyheidt.com/poway.html): October 2026 market snapshot for houses and condos, fire hazard zones and disclosures, horse properties, Poway Unified schools.
 - [Encinitas (92024, 92007)](https://rickyheidt.com/encinitas.html): Leucadia, Cardiff by the Sea, Olivenhain, Old and New Encinitas.
 
 ## North County and inland
@@ -64,5 +64,5 @@ Market numbers on the neighborhood pages state the month and the source next to 
 - [University Heights](https://rickyheidt.com/university-heights.html)
 - [Normal Heights](https://rickyheidt.com/normal-heights.html)
 - [Kensington](https://rickyheidt.com/kensington.html)
-- [City Heights](https://rickyheidt.com/city-heights.html)
+- [City Heights](https://rickyheidt.com/city-heights.html): October 2026 market snapshot for the 92105 ZIP (houses and condos), bungalows, duplexes, ADU and investor notes.
 - [Mission Valley](https://rickyheidt.com/mission-valley.html)

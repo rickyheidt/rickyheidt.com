@@ -3,6 +3,18 @@
 Newest first. Each automated run adds an entry: date, run type (A on the 1st, B on the 15th), focus
 area, pages changed, checker counts before and after, and the next focus area.
 
+## Run A, 2026-12-01
+- Focus area: 4, Poway.
+- Pages changed: poway.html (October 2026 GSDAR market section for 92064, fire hazard zones and
+  disclosures from the City of Poway, three FAQs, description, dateModified), city-heights.html
+  (lead driven: October 2026 GSDAR market section for 92105, two FAQs, title, description,
+  dateModified), netlify.toml and robots.txt (seo-audit folder blocked on the live site, per Ricky),
+  llms.txt, sitemap.xml (two lastmod dates).
+- Checker: 0 errors, 3 warnings, 10 notes before and after.
+- Netlify: no active Composio connection, so the deploy step could not run.
+- Report: `reports/2026-12-01.md`.
+- Next run: 2026-12-15, run B, focus area 5 (Encinitas and Cardiff).
+
 ## Run B, 2026-11-15
 - Focus area: 3, Rancho Santa Fe, Fairbanks Ranch and Santaluz.
 - Pages changed: rancho-santa-fe.html (October 2026 market section for 92067 and 92091, things to

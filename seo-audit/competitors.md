@@ -19,6 +19,7 @@ Add a business here only after seeing it rank for one of our queries. Do not see
 | HomeLight, Agent Pronto, Bankrate, Ramsey (agent directories) | 3 | various | not fetched | Del Mar and Solana Beach agent queries | 2026-11-01 | 2026-11-01 |
 | Homes.com, Orchard, Zillow, Houzeo, city-stats, Altos | 3 | various | not fetched | Del Mar and Solana Beach buy and market queries | 2026-11-01 | 2026-11-01 |
 | Del Mar Sandpiper, Coast News, City of Del Mar news | 4 | various | not fetched | Del Mar short term rental queries | 2026-11-01 | 2026-11-01 |
+| Peter Heines (Compass) | 1 | https://peterheines.com | https://peterheines.com/sitemap.xml (index: static, blog, neighborhoods, listings) | "living in Poway pros and cons", "Poway vs Rancho Bernardo"; Compass agent profile for "Poway real estate agent" | 2026-12-01 | 2026-12-01 |
 | bcre.com | 2 | https://bcre.com | https://bcre.com/sitemap.xml | RSF real estate, Covenant, Fairbanks Ranch | 2026-11-15 | 2026-11-15 |
 | Coldwell Banker | 2 | https://www.coldwellbankerhomes.com | not fetched (enterprise scale) | Carmel Valley Mello-Roos and HOA queries through listing pages | 2026-10-21 | 2026-10-21 |
 | Douglas Elliman | 2 | https://www.elliman.com | not fetched | One 92130 listing for "Carmel Valley Mello-Roos" | 2026-10-21 | 2026-10-21 |
@@ -31,6 +32,37 @@ Groups: 1 local agent or team, 2 brokerage page, 3 portal or aggregator, 4 local
 ## Snapshots
 
 Newest run first. One block per competitor checked that run (template in PLAYBOOK.md section 9).
+
+### Run of 2026-12-01 (run A, focus Poway)
+
+Poway queries are led by portals (Homes.com, Redfin, Zillow, Trulia), data sites (PropertyShark,
+RealtyTrac, Houzeo) and agent directories (HomeLight, Agent Pronto, Ramsey). One local agent site
+shows up across the living and comparison queries.
+
+#### Peter Heines, Compass (group 1), peterheines.com
+- Ranks for: "living in Poway pros and cons" (two blog posts), "Poway vs Rancho Bernardo" (a 92064 vs
+  92128 luxury post), a Compass profile in "best Poway real estate agent" results. Approximate.
+- Sitemap: index of 6; 81 blog URLs, 10 neighborhood pages (Poway, Rancho Bernardo, Rancho
+  Penasquitos, Scripps Ranch, Escondido, Ramona and others), 16 static. 28 blog URLs mention Poway.
+  Recent posts: Poway holiday calendar (2026-11-27), "Luxury homes in Poway: what $2 million buys you"
+  (2026-11-12), the Poway Road corridor and density (2026-10-30), horse property square footage rule
+  (2026-10-16), the Mello-Roos line through Rancho Bernardo (2026-10-15). Publishes about weekly.
+- Winning page vs ours: hyperlocal, dated posts on one topic each (horse property rules, Mello-Roos
+  lines, corridor zoning). Our page now has a dated GSDAR market section and the city's fire zone
+  facts, which their pages fetched this run did not show.
+- Market report: not seen as a dated monthly ZIP report this run.
+- Decision: close now on the market and fire zone answers (done); backlog a Poway vs Rancho Bernardo
+  comparison and a Poway horse property and zoning explainer from city sources.
+
+#### Directories and portals (group 3)
+- "Poway real estate agent": HomeLight, Agent Pronto, Ramsey Solutions, RealEstateAgents.com,
+  HomeGuide, Thumbtack, BiggerPockets. Ignore (directories).
+- "Poway housing market 2026": Zillow (typical value), Redfin, PropertyShark, Houzeo, RealtyTrac,
+  FastExpert, Resideline. None of the results gave a dated GSDAR 92064 figure.
+
+#### Not rechecked this run
+- SV Premier, Amy Green, Sonja Huter, Caspersen Group and bcre.com do not show up for Poway queries;
+  recheck at the Encinitas run (Amy Green posts on Encinitas).
 
 ### Run of 2026-11-15 (run B, focus Rancho Santa Fe)
 

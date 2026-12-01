@@ -8,6 +8,12 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
 
+# Private audit working files: never indexed
+[[headers]]
+  for = "/seo-audit/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
 # Styles and scripts: browsers check with Netlify on each visit and get a quick
 # "not modified" when nothing changed. A long fixed cache let returning visitors keep an
 # old stylesheet after an update (the new neighborhoods menu showed up unstyled).
@@ -41,6 +47,13 @@
 # splits the same page across two internal-link targets.
 [build.processing.html]
   pretty_urls = false
+
+# The SEO audit's working files are private, so the live site never serves them.
+[[redirects]]
+  from = "/seo-audit/*"
+  to = "/404.html"
+  status = 404
+  force = true
 
 # The old Netlify address serves a complete second copy of the site. Send it to
 # the real domain so only one version can be crawled and linked to.

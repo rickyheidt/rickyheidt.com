@@ -130,8 +130,10 @@ Rows added 2026-11-15 (run B, focus Rancho Santa Fe). October 2026 GSDAR Local M
 | Median sales price, year to date | Attached | 92075 Solana Beach | 2026-01 to 2026-10 | $1,635,000 (+7.2%, 53 sales), 96.8% of original list, 34 days | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/92075-SolanaBeach | 2026-11-15 | On solana-beach.html, del-mar.html |
 | Median sales price | Attached | 92075 Solana Beach | 2026-10 | $1,520,000 (5 sales, small sample) | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/92075-SolanaBeach | 2026-11-15 | On solana-beach.html with small sample note |
 | Inventory and months of supply | Attached | 92075 Solana Beach | 2026-10 | 20, 4.0 months | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/92075-SolanaBeach | 2026-11-15 | On solana-beach.html |
-| Median sales price, year to date | Detached | 92064 Poway | 2026-01 to 2026-10 | $1,380,000 (+10.4%); October $1,202,500, 25 sales; 2.2 months | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/92064-Poway | 2026-11-15 | Not on the site yet |
-| Median sales price, year to date | Attached | 92064 Poway | 2026-01 to 2026-10 | $732,000 (-1.4%) | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/92064-Poway | 2026-11-15 | Not on the site yet |
+| Median sales price, year to date | Detached | 92064 Poway | 2026-01 to 2026-10 | $1,380,000 (+10.4%, 283 sales vs 288); 98.3% of original list; 33 days | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/92064-Poway | 2026-12-01 | Re-fetched 2026-12-01 (2026-11 URL still serves October). On poway.html |
+| Median sales price | Detached | 92064 Poway | 2026-10 | $1,202,500 (+14.5%, 25 sales vs 41) | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/92064-Poway | 2026-12-01 | On poway.html, YTD leads |
+| Inventory, months of supply, pending, new listings | Detached | 92064 Poway | 2026-10 | 59 (78 a year earlier), 2.2 months (2.8), 16 pending (31), 31 new listings (37) | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/92064-Poway | 2026-12-01 | On poway.html |
+| Median sales price, year to date | Attached | 92064 Poway | 2026-01 to 2026-10 | $732,000 (-1.4%, 43 sales); October 2 sales; 12 for sale, 2.8 months | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/92064-Poway | 2026-12-01 | On poway.html |
 | Median sales price, year to date | Detached | 92024 Encinitas | 2026-01 to 2026-10 | $2,410,000 (+11.4%); October $2,425,000, 18 sales; 2.5 months | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/92024-Encinitas | 2026-11-15 | Not on the site yet |
 | Median sales price, year to date | Attached | 92024 Encinitas | 2026-01 to 2026-10 | $1,199,500 (-2.9%) | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/92024-Encinitas | 2026-11-15 | Not on the site yet |
 
@@ -166,11 +168,19 @@ Rows added 2026-11-15 (run B). NSDCAR October 2026 reports, current as of Novemb
 
 | Metric | Type | Geography | Period | Value | Source | URL | Pulled | Notes |
 |---|---|---|---|---|---|---|---|---|
+| Median sales price, year to date | Detached | 92105 City Heights (GSDAR label; whole ZIP) | 2026-01 to 2026-10 | $739,900 (+3.4%, 111 sales vs 92); 99.9% of original list | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/92105-CityHeights | 2026-12-01 | On city-heights.html |
+| Median sales price | Detached | 92105 | 2026-10 | $760,000 (+7.0%, 9 sales, small sample); 39 days | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/92105-CityHeights | 2026-12-01 | On city-heights.html with small sample note |
+| Inventory and months of supply | Detached | 92105 | 2026-10 | 20, 1.8 months | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/92105-CityHeights | 2026-12-01 | On city-heights.html |
+| Median sales price, year to date | Attached | 92105 | 2026-01 to 2026-10 | $445,000 (-3.3%, 57 sales) | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/92105-CityHeights | 2026-12-01 | On city-heights.html |
+| Inventory and months of supply | Attached | 92105 | 2026-10 | 32, 5.2 months | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/92105-CityHeights | 2026-12-01 | On city-heights.html |
+| Median sales price, year to date | Detached | 91977 Spring Valley | 2026-01 to 2026-10 | $800,000 (+0.1%, 247 sales); October $782,500, 14 sales; 55 for sale, 2.2 months | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/91977-SpringValley | 2026-12-01 | Not on the site (no Spring Valley page); for backlog evidence |
+| Median sales price, year to date | Attached | 91977 Spring Valley | 2026-01 to 2026-10 | $542,700 (-2.7%, 75 sales); 32 for sale, 4.1 months | GSDAR Local Market Update | http://sdar.stats.10kresearch.com/docs/lmu/2026-10/x/91977-SpringValley | 2026-12-01 | Not on the site |
 
 ## Rates, loan limits and affordability
 
 | Metric | Geography | Period | Value | Source | URL | Pulled | Notes |
 |---|---|---|---|---|---|---|---|
+| 30 year fixed average | US | Week of 2026-11-25 | 7.21% (15 year 6.54%) | Freddie Mac PMMS | https://www.freddiemac.com/pmms/docs/PMMS_history.csv | 2026-12-01 | On poway.html and city-heights.html. Week of 2026-11-19 was 7.28% |
 | 30 year fixed average | US | Week of 2026-11-12 | 7.11% | Freddie Mac PMMS | https://www.freddiemac.com/pmms/docs/PMMS_history.csv | 2026-11-15 | On carmel-valley, del-mar, solana-beach, rancho-santa-fe |
 | High balance conforming limit, 1 unit | San Diego County | 2026 | $1,104,000 | FHFA county list | https://www.fhfa.gov/document/d/cll/fullcountyloanlimitlist2026_hera-based_final_flat.csv | 2026-11-15 | Re-fetched; on rancho-santa-fe.html. 2027 limits not yet announced |
 | Next FOMC meeting | US | 2026 | December 8 to 9, 2026 | Federal Reserve | https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm | 2026-11-15 | From the 2026-10-21 row; calendar page reached this run. Not on the site |
