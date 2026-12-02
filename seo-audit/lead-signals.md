@@ -12,6 +12,40 @@ Rules for this file:
 
 None yet.
 
+## 2026-12-02 (Wed)
+
+Scope: 296 leads checked (own: Ricky's 200 most recently active; pond: 101 team pond leads from the last 120 days); 51 were on Zillow or IDX in the last 14 days (own 14, pond 37), and 12 of them had San Diego County property events recorded in Follow Up Boss (own 2, pond 10). Follow Up Boss recorded far fewer property events today than on Dec 1, so today's counts are much thinner; weigh them lightly.
+
+Where they are looking (people browsing each ZIP, last 14 days):
+- 91977 Spring Valley: 4 (own 0, pond 4)
+- 92071 Santee: 1 (own 1, pond 0)
+- 92029 Escondido (west): 1 (own 1, pond 0)
+- 92130 Carmel Valley: 1 (own 0, pond 1)
+- 92019 El Cajon (Rancho San Diego): 1 (own 0, pond 1)
+- 92117 Clairemont: 1 (own 0, pond 1)
+- 92037 La Jolla: 1 (own 0, pond 1)
+- 91945 Lemon Grove: 1 (own 0, pond 1)
+- 92069 San Marcos: 1 (own 0, pond 1)
+- 92139 Paradise Hills: 1 (own 0, pond 1)
+- 91902 Bonita: 1 (own 0, pond 1)
+
+What they want (for sale home views in San Diego County, last 14 days):
+- Price: $500K to $750K 5 views (own 1, pond 4); under $500K 4 (own 0, pond 4); $750K to $1M 4 (own 4, pond 0); $1M to $1.5M 2 (own 0, pond 2); $1.5M to $2M 1 (own 0, pond 1); $2M plus 0 (own 0, pond 0).
+- Size: 3 bed 8 views (own 2, pond 6); 4 bed 4 (own 2, pond 2); 2 bed 2 (own 0, pond 2); 5 bed or more 1 (own 0, pond 1); 1 bed 0 (own 0, pond 0).
+- Buy vs rent: 10 people looked only at homes for sale (own 2, pond 8), 1 only at rentals (own 0, pond 1), 0 at both (own 0, pond 0).
+
+Hottest patterns today:
+- Spring Valley (91977) is again the most browsed ZIP, third day running, all from pond leads.
+- 3 bed homes under $750K in East County and the South Bay lead what people view.
+- Out of area interest worth a referral angle: north Dallas suburbs (Texas), with Chula Vista as the San Diego alternative.
+
+Website (from the brief):
+- Google Search Console Nov 23 to 29: 124 impressions (102 the week before), 0 clicks, average spot about 70 (was about 63). "homes for sale in city heights" 15 impressions at spot 47, flat.
+- Analytics Nov 25 to Dec 1: 2 visitors (11 the week before), 4 sessions.
+- Netlify: one contact form submission Tue Dec 1, 6:43 PM, not readable; no home value or relocation guide submissions.
+
+Website idea shown on the brief: none
+
 ## 2026-12-01 (Tue)
 
 Scope: 394 leads checked (own: Ricky's 300 most recently active; pond: 94 team pond leads from the last 120 days); 44 browsed San Diego County homes in the last 14 days (own 12, pond 32).
