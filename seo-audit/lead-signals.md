@@ -12,6 +12,37 @@ Rules for this file:
 
 None yet.
 
+## 2026-12-03 (Thu)
+
+Scope: 296 leads checked (own: Ricky's 200 most recently active; pond: 96 team pond leads from the last 120 days); 48 were on Zillow or IDX in the last 14 days (own 14, pond 34), and 8 of them had San Diego County property events recorded in Follow Up Boss (own 2, pond 6). Follow Up Boss again recorded few property events, so these counts are thin; weigh them lightly.
+
+Where they are looking (people browsing each ZIP, last 14 days):
+- 92130 Carmel Valley: 2 (own 1, pond 1)
+- 92071 Santee: 1 (own 1, pond 0)
+- 92019 El Cajon (Rancho San Diego): 1 (own 0, pond 1)
+- 91945 Lemon Grove: 1 (own 0, pond 1)
+- 91977 Spring Valley: 1 (own 0, pond 1)
+- 92069 San Marcos: 1 (own 0, pond 1)
+- 92139 Paradise Hills: 1 (own 0, pond 1)
+- 91902 Bonita: 1 (own 0, pond 1)
+
+What they want (for sale home views in San Diego County, last 14 days):
+- Price: under $500K 4 views (own 1, pond 3); $500K to $750K 3 (own 1, pond 2); $1M to $1.5M 2 (own 0, pond 2); $750K to $1M 1 (own 1, pond 0); $1.5M to $2M 0 (own 0, pond 0); $2M plus 0 (own 0, pond 0).
+- Size: 3 bed 5 views (own 1, pond 4); 2 bed 2 (own 1, pond 1); 4 bed 1 (own 0, pond 1); 5 bed or more 1 (own 0, pond 1); 1 bed 0 (own 0, pond 0).
+- Buy vs rent: 8 people looked only at homes for sale (own 2, pond 6), 0 only at rentals (own 0, pond 0), 0 at both (own 0, pond 0).
+
+Hottest patterns today:
+- Activity outside the recorded events: one of Ricky's buyers who usually browses the back country (Ramona and Alpine) switched to a 4 bed in Spring Valley (91977) around $750K, which keeps Spring Valley in view.
+- Carmel Valley (92130) shows interest from both groups, including a deed restricted (below market price) home.
+- Out of area browsing among pond leads spans several states (Midwest and Imperial County), not a clear referral pattern.
+
+Website (from the brief):
+- Google Search Console Nov 25 to Dec 1: 147 impressions (100 the week before), 0 clicks, average spot about 64 (was about 67). Top page by impressions: normal-heights.html (31). "homes for sale in city heights" 14 impressions at spot 46.
+- Analytics Nov 26 to Dec 2: 4 visitors (8 the week before), 6 sessions.
+- Netlify: one contact form submission Wed Dec 2, 8:30 AM, not readable; no home value or relocation guide submissions.
+
+Website idea shown on the brief: none
+
 ## 2026-12-02 (Wed)
 
 Scope: 296 leads checked (own: Ricky's 200 most recently active; pond: 101 team pond leads from the last 120 days); 51 were on Zillow or IDX in the last 14 days (own 14, pond 37), and 12 of them had San Diego County property events recorded in Follow Up Boss (own 2, pond 10). Follow Up Boss recorded far fewer property events today than on Dec 1, so today's counts are much thinner; weigh them lightly.
