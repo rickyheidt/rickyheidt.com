@@ -12,6 +12,37 @@ Rules for this file:
 
 None yet.
 
+## 2026-12-05 (Sat)
+
+Scope: 301 leads checked (own: Ricky's 200 most recently active; pond: 101 team pond and other leads from the last 120 days); 48 were on Zillow or IDX in the last 14 days (own 15, pond 33), and 10 of them had San Diego County property events recorded in Follow Up Boss (own 3, pond 7). Follow Up Boss again recorded few property events, so these counts are thin; weigh them lightly.
+
+Where they are looking (people browsing each ZIP, last 14 days):
+- 92130 Carmel Valley: 2 (own 1, pond 1)
+- 92114 Encanto and Skyline: 1 (own 1, pond 0)
+- 92071 Santee: 1 (own 1, pond 0)
+- 92019 El Cajon (Rancho San Diego): 1 (own 0, pond 1)
+- 92102 Golden Hill and Sherman Heights: 1 (own 0, pond 1)
+- 91902 Bonita: 1 (own 0, pond 1)
+- 92069 San Marcos: 1 (own 0, pond 1)
+- 92139 Paradise Hills: 1 (own 0, pond 1)
+
+What they want (for sale home views in San Diego County, last 14 days):
+- Price: under $500K 5 views (own 2, pond 3); $1M to $1.5M 3 (own 0, pond 3); $500K to $750K 1 (own 1, pond 0); $750K to $1M 1 (own 1, pond 0); $1.5M to $2M 0 (own 0, pond 0); $2M plus 0 (own 0, pond 0).
+- Size: 3 bed 3 views (own 1, pond 2); 2 bed 2 (own 1, pond 1); 5 bed or more 2 (own 0, pond 2); 4 bed 1 (own 0, pond 1); 1 bed 0 (own 0, pond 0).
+- Buy vs rent: 10 people looked only at homes for sale (own 3, pond 7), 0 only at rentals (own 0, pond 0), 0 at both (own 0, pond 0).
+
+Hottest patterns today:
+- Activity outside the recorded events: one of Ricky's longtime buyers saved a 3 bed single family home in University City (92122) around $1.3M, a second look at the same street after an earlier tour.
+- A pond lead's views moved to Imperial County (Imperial and Calexico), a referral angle rather than a San Diego page need.
+- Another own lead is back looking at East County after a quiet stretch, around $480K, last flagged in Alpine (91901).
+
+Website (from the brief):
+- Google Search Console Nov 27 to Dec 3: 159 impressions (117 the week before), 0 clicks, average spot about 60 (was about 69). Mission Beach queries started appearing: "homes for sale in mission beach" 7 impressions at about spot 79, "houses in mission beach" 7 at about spot 81. "homes for sale in city heights" 14 at spot 45.
+- Analytics Nov 28 to Dec 4: 6 visitors (5 the week before), 8 sessions (5 the week before), 3 sessions from organic social (1 the week before).
+- Netlify: no new form submissions since Wed Dec 2; no home value or relocation guide submissions.
+
+Website idea shown on the brief: none
+
 ## 2026-12-04 (Fri)
 
 Scope: 295 leads checked (own: Ricky's 200 most recently active; pond: 94 team pond leads from the last 120 days, plus 1 new lead); 51 were on Zillow or IDX in the last 14 days (own 15, pond 36), and 10 of them had San Diego County property events recorded in Follow Up Boss (own 3, pond 7). Follow Up Boss again recorded few property events, so these counts are thin; weigh them lightly.
