@@ -12,6 +12,39 @@ Rules for this file:
 
 None yet.
 
+## 2026-12-07 (Mon)
+
+Scope: 393 leads checked (own: Ricky's 300 most recently active; pond: 102 team pond and other leads from the last 120 days, some overlap); 46 were on Zillow or IDX in the last 14 days (own 17, pond 29), and 11 of them had San Diego County property events recorded in Follow Up Boss (own 5, pond 6). Follow Up Boss still records few property events, so these counts are thin; weigh them lightly.
+
+Where they are looking (people browsing each ZIP, last 14 days):
+- 92139 Paradise Hills: 2 (own 0, pond 2)
+- 92130 Carmel Valley: 1 (own 1, pond 0)
+- 92114 Encanto and Skyline: 1 (own 1, pond 0)
+- 92102 Golden Hill and Sherman Heights: 1 (own 0, pond 1)
+- 92071 Santee: 1 (own 1, pond 0)
+- 92069 San Marcos: 1 (own 0, pond 1)
+- 92040 Lakeside: 1 (own 1, pond 0)
+- 92027 Escondido (east): 1 (own 1, pond 0)
+- 92019 El Cajon (Rancho San Diego): 1 (own 0, pond 1)
+- 91902 Bonita: 1 (own 0, pond 1)
+
+What they want (for sale home views in San Diego County, last 14 days):
+- Price: under $500K 4 views (own 2, pond 2); $500K to $750K 3 (own 2, pond 1); $750K to $1M 2 (own 2, pond 0); $1M to $1.5M 3 (own 0, pond 3); $1.5M to $2M 0 (own 0, pond 0); $2M plus 0 (own 0, pond 0).
+- Size: 3 bed 4 views (own 2, pond 2); 4 bed 2 (own 1, pond 1); 5 bed or more 2 (own 0, pond 2); 2 bed 2 (own 1, pond 1); lots or land 2 (own 2, pond 0); 1 bed 0 (own 0, pond 0).
+- Buy vs rent: 11 people looked only at homes for sale (own 5, pond 6), 0 only at rentals (own 0, pond 0), 0 at both (own 0, pond 0).
+
+Hottest patterns today:
+- An own buyer with a 0 to 3 month timeline who toured two Escondido (92027) 4 beds on Saturday is now opening 5 bed homes around $900K there, and a lender is starting the loan application.
+- An own buyer lead browsing Lakeside (92040) moved on to 4 bed homes in Santee (92071) around $690K.
+- Activity outside the recorded events: an own lead in Alpine (91901) is comparing a 3 bed mobile home around $180K with 3 bed homes around $546K, and a pond lead split between Chula Vista and Texas saved 10 homes in one day.
+
+Website (from the brief):
+- Google Search Console Nov 29 to Dec 5: 174 impressions (117 the week before), 0 clicks, average spot about 62 (was about 70). "homes for sale in city heights" 17 impressions at about spot 44; "homes for sale in normal heights" 17 at about spot 74; "best suburbs near san diego" 3 at about spot 18.
+- Analytics Nov 30 to Dec 6: 7 visitors (3 the week before), 9 sessions (3 the week before), 4 sessions from organic social (1 the week before). Last 28 days: 55 visitors (113 the 28 days before).
+- Netlify: no new form submissions since Wed Dec 2; no home value or relocation guide submissions.
+
+Website idea shown on the brief: none
+
 ## 2026-12-06 (Sun)
 
 Scope: 295 leads checked (own: Ricky's 200 most recently active; pond: 95 team pond and other leads from the last 120 days); 51 were on Zillow or IDX in the last 14 days (own 17, pond 34), and 12 of them had San Diego County property events recorded in Follow Up Boss (own 5, pond 7). Follow Up Boss still records few property events, so these counts are thin; weigh them lightly.
