@@ -12,6 +12,36 @@ Rules for this file:
 
 None yet.
 
+## 2026-12-09 (Wed)
+
+Scope: 388 leads checked (own: Ricky's 300 most recently active; pond: 88 more team pond and other leads from the last 120 days); 48 were on Zillow or IDX in the last 14 days (own 15, pond 33), and 12 of them had San Diego County property events recorded in Follow Up Boss (own 5, pond 7). Follow Up Boss still records few property events, so these counts are thin; weigh them lightly.
+
+Where they are looking (property events in each ZIP, last 14 days):
+- 92139 Paradise Hills: 3 (own 0, pond 3)
+- 92071 Santee: 3 (own 3, pond 0)
+- 92130 Carmel Valley: 2 (own 2, pond 0)
+- 92084 Vista: 1 (own 0, pond 1)
+- 92040 Lakeside: 1 (own 0, pond 1)
+- 92027 Escondido (east): 1 (own 1, pond 0)
+- 92114 Encanto and Skyline: 1 (own 1, pond 0)
+- 92026 Escondido (north): 1 (own 0, pond 1)
+- 92102 Golden Hill and Sherman Heights: 1 (own 0, pond 1)
+- 91902 Bonita: 1 (own 0, pond 1)
+
+What they want (for sale home events in San Diego County, last 14 days):
+- Price: under $500K 8 (own 3, pond 5); $500K to $750K 3 (own 2, pond 1); $750K to $1M 2 (own 2, pond 0); $1M to $1.5M 2 (own 0, pond 2); $1.5M to $2M 0 (own 0, pond 0); $2M plus 0 (own 0, pond 0).
+- Size: 3 bed 3 (own 2, pond 1); 4 bed 3 (own 1, pond 2); 5 bed or more 2 (own 0, pond 2); 2 bed 5 (own 2, pond 3); lots or land 2 (own 2, pond 0); 1 bed 0 (own 0, pond 0).
+- Buy vs rent: 12 (own 5, pond 7) people looked only at homes for sale, 0 (own 0, pond 0) only at rentals, 0 (own 0, pond 0) at both.
+
+Hottest patterns today:
+- Santee (92071) and Carmel Valley (92130) lead among Ricky's own leads; Paradise Hills (92139) leads in the pond, mostly condos under $500K.
+- North County inquiries keep coming in under $500K (Vista and Escondido), and several of those leads have rent level budgets, so buy vs rent intent is mixed.
+- Rentals are not flagged as rentals in Follow Up Boss events, so the buy vs rent split undercounts renters.
+
+Website (from the brief): GA4 Dec 2 to 8, 6 visitors (prior week 2), 6 visits (4), 1 engaged (1), Organic Social 3 of 6 visits; Search Console Dec 1 to 7, 155 impressions (147), 1 click (0), average position 64.7 (65.1); best striking distance query 'best suburbs near san diego' at 18.5 on the relocation guide; Netlify forms, one contact form submission on Dec 9 not yet confirmed as a lead.
+
+Website idea shown on the brief: none
+
 ## 2026-12-08 (Tue)
 
 Scope: 392 leads checked (own: Ricky's 300 most recently active; pond: 102 team pond and other leads from the last 120 days, some overlap); 50 were on Zillow or IDX in the last 14 days (own 18, pond 32), and 12 of them had San Diego County property events recorded in Follow Up Boss (own 6, pond 6). Follow Up Boss still records few property events, so these counts are thin; weigh them lightly.
