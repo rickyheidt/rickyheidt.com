@@ -12,6 +12,38 @@ Rules for this file:
 
 None yet.
 
+## 2026-12-11 (Fri)
+
+Scope: 391 leads checked (own: Ricky's 300 most recently active; pond: 91 more team pond and other leads from the last 120 days); 48 were on Zillow or IDX in the last 14 days (own 14, pond 34), and 15 of them had San Diego County property events recorded in Follow Up Boss (own 5, pond 10). All events loaded. Ricky's new Zillow leads are still paused, so own lead counts stay thin.
+
+Where they are looking (property events in each ZIP, last 14 days):
+- 92071 Santee: 3 (own 3, pond 0)
+- 92139 Paradise Hills: 3 (own 0, pond 3)
+- 92130 Carmel Valley: 2 (own 2, pond 0)
+- 92027 Escondido (east): 1 (own 1, pond 0)
+- 92114 Encanto and Skyline: 1 (own 1, pond 0)
+- 92084 Vista: 1 (own 0, pond 1)
+- 91913 Chula Vista (Otay Ranch): 1 (own 0, pond 1)
+- 92110 Morena and Bay Park: 1 (own 0, pond 1)
+- 92040 Lakeside: 1 (own 0, pond 1)
+- 92026 Escondido (north): 1 (own 0, pond 1)
+- 92102 Golden Hill and Sherman Heights: 1 (own 0, pond 1)
+- 92057 Oceanside (north): 1 (own 0, pond 1)
+
+What they want (San Diego County home events, last 14 days, views):
+- Price: under $500K 8 (own 3, pond 5); $500K to $750K 5 (own 2, pond 3); $750K to $1M 3 (own 2, pond 1); $1M to $1.5M 2 (own 0, pond 2); $1.5M to $2M 0 (own 0, pond 0); $2M plus 0 (own 0, pond 0).
+- Size: 3 bed 5 (own 2, pond 3); 4 bed 3 (own 1, pond 2); 5 bed or more 2 (own 0, pond 2); 2 bed 6 (own 2, pond 4); lots or land 2 (own 2, pond 0); 1 bed 0 (own 0, pond 0).
+- Buy vs rent: 15 (own 5, pond 10) people looked only at homes for sale, 0 (own 0, pond 0) only at rentals, 0 (own 0, pond 0) at both.
+
+Hottest patterns today:
+- The strongest single signal is a pond buyer saving 4 bedroom homes in Bonita (91902) in the $1.25M to $1.4M range, repeat activity across three months.
+- Santee (92071) leads today's ZIP list on repeat views from one of Ricky's own leads, homes around $700K.
+- Most pond activity remains 2 and 3 bed homes under $750K spread across South Bay, East County and North County; several budgets read like renters, and rentals are not flagged in these events.
+
+Website (from the brief): GA4 Dec 4 to 10, 7 visitors (prior week 5), 7 visits (7), 0 engaged (2), Organic Social 4 of 7 visits; Search Console Dec 3 to 9, 164 impressions (146), 1 click (0), average position 65.6 (62.7); best striking distance query 'best suburbs near san diego' at 18 on the relocation guide; Netlify forms, no new submissions since Dec 9.
+
+Website idea shown on the brief: none
+
 ## 2026-12-10 (Thu)
 
 Scope: 391 leads checked (own: Ricky's 300 most recently active; pond: 91 more team pond and other leads from the last 120 days); 47 were on Zillow or IDX in the last 14 days (own 14, pond 33), and 15 of them had San Diego County property events recorded in Follow Up Boss (own 5, pond 10). Events for 3 people did not load (rate limit), so counts are slightly low. Ricky's new Zillow leads are paused this week, so own lead counts will stay thin.
