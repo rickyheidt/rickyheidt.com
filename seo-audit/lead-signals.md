@@ -12,6 +12,38 @@ Rules for this file:
 
 None yet.
 
+## 2026-12-12 (Sat)
+
+Scope: 390 leads checked (own: Ricky's 300 most recently active; pond: 90 more team pond and other leads from the last 120 days); 49 were on Zillow or IDX in the last 14 days (own 14, pond 35), and 16 of them had San Diego County property events recorded in Follow Up Boss (own 5, pond 11). All events loaded. Ricky's new Zillow leads are still paused, so own lead counts stay thin.
+
+Where they are looking (property events in each ZIP, last 14 days):
+- 92139 Paradise Hills: 4 (own 0, pond 4)
+- 92071 Santee: 3 (own 3, pond 0)
+- 92130 Carmel Valley: 2 (own 2, pond 0)
+- 91913 Chula Vista (Otay Ranch): 2 (own 0, pond 2)
+- 92027 Escondido (east): 1 (own 1, pond 0)
+- 92114 Encanto and Skyline: 1 (own 1, pond 0)
+- 92084 Vista: 1 (own 0, pond 1)
+- 92110 Morena and Bay Park: 1 (own 0, pond 1)
+- 92040 Lakeside: 1 (own 0, pond 1)
+- 92026 Escondido (north): 1 (own 0, pond 1)
+- 92102 Golden Hill and Sherman Heights: 1 (own 0, pond 1)
+- 92057 Oceanside (north): 1 (own 0, pond 1)
+
+What they want (San Diego County home events, last 14 days, views):
+- Price: under $500K 9 (own 3, pond 6); $500K to $750K 5 (own 2, pond 3); $750K to $1M 3 (own 2, pond 1); $1M to $1.5M 3 (own 0, pond 3); $1.5M to $2M 0 (own 0, pond 0); $2M plus 0 (own 0, pond 0).
+- Size: 3 bed 5 (own 2, pond 3); 4 bed 3 (own 1, pond 2); 5 bed or more 3 (own 0, pond 3); 2 bed 7 (own 2, pond 5); lots or land 2 (own 2, pond 0); 1 bed 0 (own 0, pond 0).
+- Buy vs rent: 16 (own 5, pond 11) people looked only at homes for sale, 0 (own 0, pond 0) only at rentals, 0 (own 0, pond 0) at both.
+
+Hottest patterns today:
+- A pond buyer is splitting time between a low priced mobile home in Chula Vista (91910) and larger homes in Imperial County; Zillow Insights flagged 10 views in 7 days on the Chula Vista home.
+- An out of area buyer keeps switching between Eastlake in Chula Vista (91914, 91915) and the McKinney, Texas area.
+- Paradise Hills (92139) leads the ZIP list on pond activity; Santee (92071) is still the top ZIP for Ricky's own leads, homes around $700K.
+
+Website (from the brief): GA4 Dec 5 to 11, 13 visitors (prior week 6), 13 visits (8), 0 engaged (2), Direct 10 and Organic Social 3 of 13 visits; Search Console Dec 4 to 10, 153 impressions (159), 1 click (0), average position 66.5 (59.8); most shown query 'homes for sale in city heights' at 44 on the City Heights page; best striking distance query 'best suburbs near san diego' at 18 on the relocation guide; Netlify forms, no new submissions since Dec 9.
+
+Website idea shown on the brief: none
+
 ## 2026-12-11 (Fri)
 
 Scope: 391 leads checked (own: Ricky's 300 most recently active; pond: 91 more team pond and other leads from the last 120 days); 48 were on Zillow or IDX in the last 14 days (own 14, pond 34), and 15 of them had San Diego County property events recorded in Follow Up Boss (own 5, pond 10). All events loaded. Ricky's new Zillow leads are still paused, so own lead counts stay thin.
@@ -402,35 +434,3 @@ Ideas the audit could weigh (not instructions):
 - City Heights and Spring Valley buyer guides (what $500K to $750K gets you, 3 to 4 bed), matching both lead demand and the climbing City Heights query.
 - A rent vs buy section for East County and South Bay renters.
 - A College Area page aimed at investors (rentals near SDSU, house hacking).
-## 2026-12-12 (Sat)
-
-Scope: 390 leads checked (own: Ricky's 300 most recently active; pond: 90 more team pond and other leads from the last 120 days); 49 were on Zillow or IDX in the last 14 days (own 14, pond 35), and 16 of them had San Diego County property events recorded in Follow Up Boss (own 5, pond 11). All events loaded. Ricky's new Zillow leads are still paused, so own lead counts stay thin.
-
-Where they are looking (property events in each ZIP, last 14 days):
-- 92139 Paradise Hills: 4 (own 0, pond 4)
-- 92071 Santee: 3 (own 3, pond 0)
-- 92130 Carmel Valley: 2 (own 2, pond 0)
-- 91913 Chula Vista (Otay Ranch): 2 (own 0, pond 2)
-- 92027 Escondido (east): 1 (own 1, pond 0)
-- 92114 Encanto and Skyline: 1 (own 1, pond 0)
-- 92084 Vista: 1 (own 0, pond 1)
-- 92110 Morena and Bay Park: 1 (own 0, pond 1)
-- 92040 Lakeside: 1 (own 0, pond 1)
-- 92026 Escondido (north): 1 (own 0, pond 1)
-- 92102 Golden Hill and Sherman Heights: 1 (own 0, pond 1)
-- 92057 Oceanside (north): 1 (own 0, pond 1)
-
-What they want (San Diego County home events, last 14 days, views):
-- Price: under $500K 9 (own 3, pond 6); $500K to $750K 5 (own 2, pond 3); $750K to $1M 3 (own 2, pond 1); $1M to $1.5M 3 (own 0, pond 3); $1.5M to $2M 0 (own 0, pond 0); $2M plus 0 (own 0, pond 0).
-- Size: 3 bed 5 (own 2, pond 3); 4 bed 3 (own 1, pond 2); 5 bed or more 3 (own 0, pond 3); 2 bed 7 (own 2, pond 5); lots or land 2 (own 2, pond 0); 1 bed 0 (own 0, pond 0).
-- Buy vs rent: 16 (own 5, pond 11) people looked only at homes for sale, 0 (own 0, pond 0) only at rentals, 0 (own 0, pond 0) at both.
-
-Hottest patterns today:
-- A pond buyer is splitting time between a low priced mobile home in Chula Vista (91910) and larger homes in Imperial County; Zillow Insights flagged 10 views in 7 days on the Chula Vista home.
-- An out of area buyer keeps switching between Eastlake in Chula Vista (91914, 91915) and the McKinney, Texas area.
-- Paradise Hills (92139) leads the ZIP list on pond activity; Santee (92071) is still the top ZIP for Ricky's own leads, homes around $700K.
-
-Website (from the brief): GA4 Dec 5 to 11, 13 visitors (prior week 6), 13 visits (8), 0 engaged (2), Direct 10 and Organic Social 3 of 13 visits; Search Console Dec 4 to 10, 153 impressions (159), 1 click (0), average position 66.5 (59.8); most shown query 'homes for sale in city heights' at 44 on the City Heights page; best striking distance query 'best suburbs near san diego' at 18 on the relocation guide; Netlify forms, no new submissions since Dec 9.
-
-Website idea shown on the brief: none
-
