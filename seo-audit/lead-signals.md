@@ -12,6 +12,38 @@ Rules for this file:
 
 None yet.
 
+## 2026-12-14 (Mon)
+
+Scope: 387 leads checked (own: Ricky's 300 most recently active; pond: 87 more team pond and other leads from the last 120 days); 47 were on Zillow or IDX in the last 14 days (own 14, pond 33), and 17 of them had San Diego County property events recorded in Follow Up Boss (own 6, pond 11). All events loaded.
+
+Where they are looking (property events in each ZIP, last 14 days):
+- 92139 Paradise Hills: 4 (own 0, pond 4)
+- 92130 Carmel Valley: 2 (own 2, pond 0)
+- 92057 Oceanside (north): 2 (own 1, pond 1)
+- 91913 Chula Vista (Otay Ranch): 2 (own 0, pond 2)
+- 92027 Escondido (east): 1 (own 1, pond 0)
+- 92071 Santee: 1 (own 1, pond 0)
+- 92114 Encanto and Skyline: 1 (own 1, pond 0)
+- 92084 Vista: 1 (own 0, pond 1)
+- 92110 Morena and Bay Park: 1 (own 0, pond 1)
+- 92040 Lakeside: 1 (own 0, pond 1)
+- 92026 Escondido (north): 1 (own 0, pond 1)
+- 92102 Golden Hill and Sherman Heights: 1 (own 0, pond 1)
+
+What they want (San Diego County home events, last 14 days, views):
+- Price: under $500K 9 (own 3, pond 6); $500K to $750K 5 (own 2, pond 3); $750K to $1M 2 (own 1, pond 1); $1M to $1.5M 3 (own 0, pond 3); $1.5M to $2M 0 (own 0, pond 0); $2M plus 0 (own 0, pond 0)
+- Beds: 3 bed 4 (own 1, pond 3); 4 bed 3 (own 1, pond 2); 5 bed or more 3 (own 0, pond 3); 2 bed 8 (own 3, pond 5); lots or land 1 (own 1, pond 0); 1 bed 0 (own 0, pond 0)
+- People: buy only 17 (own 6, pond 11); rent only 0 (own 0, pond 0); both 0 (own 0, pond 0)
+
+Hottest patterns today:
+- North and east county houses for sale with land drew fresh saves and repeat views (Ramona came up for two of Ricky's own buyers in buyer activity emails).
+- Under $500K and 2 bed homes still lead the views, mostly pond leads.
+- Pond interest keeps clustering in Paradise Hills; a North County pond lead split between Fallbrook and Temecula.
+
+Website (from the brief): GA Dec 7 to Dec 13: 12 visitors (was 7), 12 visits (was 9), 0 engaged (was 2), 0 key events; 28 days: 34 visitors (was 146). Search Console Dec 6 to Dec 12: 157 impressions (was 174), 1 click (was 0), average position 62.3 (was 62.5). Netlify forms: no new submissions since 2026-12-12 (contact).
+
+Website idea shown on the brief: none
+
 ## 2026-12-13 (Sun)
 
 Scope: 389 leads checked (own: Ricky's 300 most recently active; pond: 89 more team pond and other leads from the last 120 days); 48 were on Zillow or IDX in the last 14 days (own 14, pond 34), and 17 of them had San Diego County property events recorded in Follow Up Boss (own 6, pond 11). All events loaded. Own lead counts stay thin while Ricky's new Zillow leads are paused.
