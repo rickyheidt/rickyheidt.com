@@ -27,7 +27,7 @@ Where they are looking (property events in each ZIP, last 14 days):
 - 92027 Escondido (east): 1 (own 1, pond 0)
 - 92040 Lakeside: 1 (own 0, pond 1)
 - 92064 Poway: 1 (own 1, pond 0)
-- 92071 92071: 1 (own 1, pond 0)
+- 92071 Santee: 1 (own 1, pond 0)
 - 92084 Vista: 1 (own 0, pond 1)
 
 What they want (San Diego County home events, last 14 days, views):
