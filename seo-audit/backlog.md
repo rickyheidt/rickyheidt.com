@@ -6,13 +6,13 @@ to Done with the date. See PLAYBOOK.md section 6.
 
 ## On deck
 
-Planned for the next run (2026-12-15, run B, focus Encinitas and Cardiff). No web-idea slugs were
-given in lead-signals.md yet, and Ricky has not made any website picks.
-1. Spring Valley (91977) buyer guide: what $500K to $800K buys, 3 and 4 bedroom houses, condos, and
-   renting vs buying. Build it only if the December lead-signals entries still show Spring Valley at
-   or near the top across two weeks or more. (Backlog 33)
-2. A rent vs buy section on buy.html for San Diego renters weighing a first purchase, with sourced
-   county rent and price figures. (Backlog 34)
+Planned for the next run (2027-01-01, run A, focus 6, Carlsbad and Oceanside). No web-idea slugs and no
+Ricky picks yet.
+1. Santee (92071) area page: houses around $700K to $900K, condos, the trolley, Mission Trails and
+   Santee Lakes, schools, with the November 2026 GSDAR 92071 numbers. Build it if the late December
+   lead-signals entries still show Santee among Ricky's own leads. (Backlog 42)
+2. Normal Heights (92116) market section and FAQs: the site's most shown page in Search Console
+   (113 impressions at about 82). (Backlog 37)
 
 ## Open
 
@@ -34,18 +34,25 @@ given in lead-signals.md yet, and Ricky has not made any website picks.
 | 28 | Rancho Santa Fe fire and insurance explainer (Fire Hazard Severity Zones by parcel, AB 38 inspections, the district WUI ordinance 2025-04, FAIR Plan), from official sources | New content | RSF fire insurance query is won by the fire district and local news; competitor pages do not explain it | Medium | 2026-11-15 |
 | 29 | Bing indexing: 1 page in the Bing index on 2026-11-15, 26 on 2026-11-29, still zero impressions; Ricky to submit the sitemap in Bing Webmaster Tools if not done, then recheck | Indexing | Bing crawl stats 2026-11-15 | High | 2026-11-15 |
 | 30 | Confirm whether Fairbanks Ranch is inside the Covenant and its ZIP; add a short subsection if sourced | Facts | No official source found 2026-11-15 | Low | 2026-11-15 |
-| 33 | Spring Valley (91977) buyer guide page: price bands ($500K to $800K), 3 and 4 bedroom houses, condos, renting vs buying | New page (lead driven) | lead-signals.md 2026-11-30: 91977 had the most leads browsing (9 people, 14 days); GSDAR 91977 Oct 2026 detached YTD median $800,000 fits the most viewed price band. Only one lead-signals entry so far and no own vs pond split, and no Search Console demand yet, so wait for the trend | Medium | 2026-12-01 |
-| 34 | Rent vs buy section (buy.html) for renters weighing a first purchase in East County and South Bay | New section (lead driven) | lead-signals.md 2026-11-30: 16 people looked at both rentals and homes for sale; needs a sourced rent series (Zillow ZORI, Tier B) and current rates | Medium | 2026-12-01 |
+| 33 | Spring Valley (91977) buyer guide page: price bands ($500K to $800K), 3 and 4 bedroom houses, condos, renting vs buying | New page (lead driven) | Faded: 91977 led 2026-11-30 to 12-02 (pond leads almost entirely) and has not appeared since 2026-12-06. Kept at Low until it returns. lead-signals.md 2026-11-30: 91977 had the most leads browsing (9 people, 14 days); GSDAR 91977 Oct 2026 detached YTD median $800,000 fits the most viewed price band. Only one lead-signals entry so far and no own vs pond split, and no Search Console demand yet, so wait for the trend | Low | 2026-12-01 |
+| 34 | Rent vs buy section (buy.html) for renters weighing a first purchase in East County and South Bay | New section (lead driven) | Entries from 2026-12-06 on show 0 renters, but the Morning Brief notes rentals are not flagged in Follow Up Boss events, so renters are undercounted; lead-signals.md 2026-11-30: 16 people looked at both rentals and homes for sale; needs a sourced rent series (Zillow ZORI, Tier B) and current rates | Medium | 2026-12-01 |
 | 35 | College Area (92115) page aimed at investors and owner occupants near SDSU (rentals, house hacking, ADU rules) | New page (lead driven) | lead-signals.md 2026-11-30: 6 people in 92115 and one investor pattern near SDSU; one entry only, no GSC demand yet | Low | 2026-12-01 |
 | 36 | Area pages for National City (91950), Chula Vista (91910, 91911), Encanto and Skyline (92114), Santee (92071), La Mesa (91942), Lakeside (92040), Otay Mesa and San Ysidro (92154) | New pages (lead driven) | lead-signals.md 2026-11-30: 5 to 6 people each in the last 14 days; one entry only; recheck against later entries and Search Console before any page | Low | 2026-12-01 |
 | 37 | Normal Heights page: 59 impressions at about 84 for "real estate normal heights" and "homes for sale in normal heights"; add a sourced 92116 market section | On-page | GSC 2026-11-01 to 2026-11-28 | Medium | 2026-12-01 |
 | 38 | Poway vs Rancho Bernardo comparison section (on both pages) and a Poway horse property and zoning explainer from City of Poway sources | New content | A local agent's comparison post ranks; GSDAR has 92064 and 92127 and 92128 reports | Medium | 2026-12-01 |
+| 42 | Santee (92071) area page (lead driven): what $700K to $900K buys, 3 and 4 bedroom houses, condos and townhomes, trolley and SR-52, Santee School District and Grossmont Union High, Mission Trails and Santee Lakes, sourced from the city and districts | New page (lead driven) | lead-signals.md: Santee in every entry from 2026-11-30 to 2026-12-14, mostly Ricky's own leads (own 2 on 12-01, own 3 on 12-08, 12-09 and 12-13, own 1 on 12-14); GSDAR 92071 Nov 2026 detached YTD median $869,000 fits the $750K to $1M and 4 bed views. No Search Console demand yet and no page | High | 2026-12-15 |
+| 43 | Paradise Hills (92139) guide: condos under $500K and houses around $795K | New page (lead driven) | lead-signals.md: top ZIP 2026-12-07 to 12-14 but pond leads only (2 to 4); weak evidence on its own | Low | 2026-12-15 |
+| 44 | North County coastal towns comparison (Del Mar, Solana Beach, Encinitas, Cardiff, Carlsbad) using one GSDAR and NSDCAR month for all | New content | A competitor published a coastal towns comparison 2026-11-22; we hold the same month of data for each ZIP | Medium | 2026-12-15 |
+| 45 | Escondido (92027) market section; the GSDAR 92027 URL did not serve a report on 2026-12-15, find the right slug | On-page (lead driven) | lead-signals.md: own lead activity in 92027 in every entry 2026-12-06 to 12-14 (touring 4 and 5 bed homes around $800K to $900K) | Medium | 2026-12-15 |
 | 19 | Real photos on Tier 1 area pages (Ricky to supply), placed near the matching text with descriptive alt text | Images | Area pages have no photos; Google Starter Guide recommends images near relevant text | Medium | 2026-10-25 |
 
 ## Done
 
 | # | Item | Done | Run |
 |---|---|---|---|
+| 46 | Carmel Valley deed restricted homes: a "Things to know" item and FAQ on City of San Diego inclusionary for sale homes (owner occupied, 15 year shared equity, San Diego Housing Commission), from the municipal code (lead driven: two own lead inquiries on a 92130 deed restricted townhome, 2026-12-08 entry; no web-idea slug) | 2026-12-15 | Run B |
+| 47 | Encinitas and Cardiff November 2026 GSDAR market section (92024 and 92007), short term rental section from the Coastal Commission staff report, three FAQs | 2026-12-15 | Run B |
+| 48 | November 2026 GSDAR refresh on carmel-valley, del-mar, solana-beach, rancho-santa-fe, poway and city-heights, including comparisons and FAQs | 2026-12-15 | Run B |
 | 39 | City Heights (92105) October 2026 GSDAR market section, two FAQs, title and description aimed at "homes for sale in city heights" (lead driven: 92105 leads plus the site's top non brand Search Console query; no web-idea slug) | 2026-12-01 | Run A |
 | 40 | Poway (92064) October 2026 GSDAR market section, fire hazard zone section from the City of Poway, three FAQs | 2026-12-01 | Run A |
 | 41 | seo-audit folder blocked on the live site (404 redirect, X-Robots-Tag noindex, robots.txt Disallow) per Ricky, 2026-11-30 | 2026-12-01 | Run A |

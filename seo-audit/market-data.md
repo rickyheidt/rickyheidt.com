@@ -4,6 +4,43 @@ Every market number used on the site, with its source. Newest period first withi
 Rules: add a row before a number goes on a page, never delete rows, mark replaced values as
 superseded in the Notes column. No source, no row. See PLAYBOOK.md section 6, phase 4.
 
+## November 2026 pull (run B, 2026-12-15)
+
+All GSDAR Local Market Updates read "Local Market Update for November 2026", current as of December 8, 2026. Values in parentheses after a count are the same period a year earlier. The 92027 Escondido URL did not serve a report.
+
+| Metric | Type | Geography | Period | Value | Source | URL | Pulled | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Median sales price | Detached | San Diego County | 2026-11 | $1,050,000 (0.0% YoY) | GSDAR Monthly Indicators | http://sdar.stats.10kresearch.com/docs/mmi/2026-11/x/report | 2026-12-15 | Not on the site |
+| Median sales price, YTD | Detached | San Diego County | 2026-01 to 2026-11 | $1,099,000 (+4.7%) | GSDAR Monthly Indicators | http://sdar.stats.10kresearch.com/docs/mmi/2026-11/x/report | 2026-12-15 | Not on the site |
+| Closed sales; inventory; months of supply; DOM | Detached | San Diego County | 2026-11 | 863 (-16.5%); 3,022 (+9.9%); 2.6; 38 | GSDAR Monthly Indicators | http://sdar.stats.10kresearch.com/docs/mmi/2026-11/x/report | 2026-12-15 | Not on the site |
+| Median sales price; inventory; months of supply | Attached | San Diego County | 2026-11 | $677,449 (+2.6%); 2,535; 3.9 | GSDAR Monthly Indicators | http://sdar.stats.10kresearch.com/docs/mmi/2026-11/x/report | 2026-12-15 | Not on the site |
+| Median sales price YTD; Nov median; closed Nov; YTD closed | Detached | 92130 Carmel Valley | 2026-11 | $2,572,500 (+0.7%); $2,278,500; 14 (14); 201 (212) | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92130-CarmelValley | 2026-12-15 | On carmel-valley.html; supersedes Oct rows |
+| Inventory; months supply; DOM Nov; % orig list Nov / YTD | Detached | 92130 Carmel Valley | 2026-11 | 19; 1.1; 25; 97.1% / 99.0% | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92130-CarmelValley | 2026-12-15 | On carmel-valley.html |
+| Median YTD; inventory; months supply; Nov closed and median | Attached | 92130 Carmel Valley | 2026-11 | $995,000 (0.0%); 43 (19 a year earlier); 4.3; 4 at $792,000 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92130-CarmelValley | 2026-12-15 | On carmel-valley.html |
+| Median YTD; YTD closed; inventory; months supply; DOM YTD; Nov closed and median; Nov % orig list | Detached | 92014 Del Mar | 2026-11 | $4,025,000 (+30.0%); 100 (84); 28; 3.1; 50; 3 at $4,500,000; 87.0% | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92014-DelMar | 2026-12-15 | On del-mar.html, solana-beach.html, rancho-santa-fe.html |
+| Median YTD; YTD closed; inventory; months supply | Attached | 92014 Del Mar | 2026-11 | $1,400,000 (-32.5%); 41; 7; 2.0 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92014-DelMar | 2026-12-15 | On del-mar.html and solana-beach.html |
+| Median YTD; YTD closed; inventory; months supply; DOM YTD; Nov closed and median; Nov % orig list | Detached | 92075 Solana Beach | 2026-11 | $2,876,000 (+4.6%); 64 (49); 13; 2.4; 45; 6 at $2,952,000; 90.7% | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92075-SolanaBeach | 2026-12-15 | On solana-beach.html and del-mar.html |
+| Median YTD; YTD closed; inventory; months supply | Attached | 92075 Solana Beach | 2026-11 | $1,677,500 (+10.5%); 55 (80); 19 (12); 3.9 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92075-SolanaBeach | 2026-12-15 | On solana-beach.html and del-mar.html |
+| Median YTD; YTD closed; inventory; months supply; % orig YTD; DOM YTD; Nov closed, median, % orig, DOM | Detached | 92067 Rancho Santa Fe | 2026-11 | $5,000,000 (0.0%); 126 (151); 66; 5.6; 92.7%; 71; 8 (15) at $5,925,000, 86.6%, 48 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92067-RanchoSantaFe | 2026-12-15 | On rancho-santa-fe.html |
+| Median YTD; YTD closed; inventory; months supply | Detached | 92091 Rancho Santa Fe | 2026-11 | $3,740,000; 23; 11; 5.0 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92091-RanchoSantaFe | 2026-12-15 | On rancho-santa-fe.html |
+| Median YTD; YTD closed | Attached | 92091 Rancho Santa Fe | 2026-11 | $1,733,428; 16 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92091-RanchoSantaFe | 2026-12-15 | On rancho-santa-fe.html |
+| Median YTD; YTD closed; inventory; months supply; % orig YTD; DOM YTD; Nov closed and median; pending; new listings | Detached | 92064 Poway | 2026-11 | $1,390,000 (+10.1%); 297 (318); 58; 2.2 (2.0); 98.3%; 33; 14 (30) at $1,424,450; 17 (23); 22 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92064-Poway | 2026-12-15 | On poway.html |
+| Median YTD; YTD closed; Nov closed; inventory; months supply | Attached | 92064 Poway | 2026-11 | $732,000 (-2.4%); 43; 0; 15; 3.8 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92064-Poway | 2026-12-15 | On poway.html |
+| Median YTD; YTD closed; inventory; months supply; % orig YTD; Nov closed, median, DOM | Detached | 92105 City Heights | 2026-11 | $737,000 (+3.8%); 122 (103); 18; 1.6; 99.6%; 11 at $690,000, 29 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92105-CityHeights | 2026-12-15 | On city-heights.html |
+| Median YTD; YTD closed; inventory; months supply | Attached | 92105 City Heights | 2026-11 | $445,000 (-3.3%); 59; 22; 4.0 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92105-CityHeights | 2026-12-15 | On city-heights.html |
+| Median YTD; YTD closed; inventory; months supply; % orig YTD; DOM YTD; Nov closed, median, DOM | Detached | 92024 Encinitas | 2026-11 | $2,420,000 (+11.1%); 268 (274); 57; 2.4 (3.1); 98.0%; 39; 18 at $2,435,000, 57 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92024-Encinitas | 2026-12-15 | On encinitas.html (new) |
+| Median YTD; YTD closed; inventory; months supply | Attached | 92024 Encinitas | 2026-11 | $1,150,000 (-6.1%); 159 (130); 38; 2.8 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92024-Encinitas | 2026-12-15 | On encinitas.html (new) |
+| Median YTD; YTD closed; inventory; months supply | Detached | 92007 Cardiff | 2026-11 | $2,850,000 (+25.3%); 43; 4; 1.0 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92007-Cardiff | 2026-12-15 | On encinitas.html (new); small sample |
+| Median YTD; YTD closed | Attached | 92007 Cardiff | 2026-11 | $1,362,500 (-22.1%); 35 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92007-Cardiff | 2026-12-15 | On encinitas.html (new) |
+| Median YTD; YTD closed; inventory; months supply | Detached | 92071 Santee | 2026-11 | $869,000 (+1.6%); 253 (301); 41; 1.8 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92071-Santee | 2026-12-15 | Not on the site; lead driven candidate |
+| Median YTD; inventory; months supply | Attached | 92071 Santee | 2026-11 | $590,000 (0.0%); 57; 3.5 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92071-Santee | 2026-12-15 | Not on the site |
+| Median YTD; inventory; months supply | Detached | 91977 Spring Valley | 2026-11 | $800,000 (+0.1%); 72; 2.9 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/91977-SpringValley | 2026-12-15 | Not on the site |
+| Median YTD; inventory; months supply | Detached | 92139 Paradise Hills | 2026-11 | $795,000 (+0.6%); 18; 2.0 | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92139-ParadiseHills | 2026-12-15 | Not on the site |
+| Median YTD | Attached | 92139 Paradise Hills | 2026-11 | $585,500 (-2.4%) | GSDAR LMU | http://sdar.stats.10kresearch.com/docs/lmu/2026-11/x/92139-ParadiseHills | 2026-12-15 | Not on the site |
+| 30 year fixed average |  | US | Week of 2026-12-10 | 7.23% (15 year 6.51%) | Freddie Mac PMMS | https://www.freddiemac.com/pmms/docs/PMMS_history.csv | 2026-12-15 | On all seven refreshed pages |
+
+October 2026 rows below are superseded on the site by the November rows above.
+
 ## County and region
 
 | Metric | Type | Geography | Period | Value | Source | URL | Pulled | Notes |

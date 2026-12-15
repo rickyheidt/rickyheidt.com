@@ -33,6 +33,23 @@ Groups: 1 local agent or team, 2 brokerage page, 3 portal or aggregator, 4 local
 
 Newest run first. One block per competitor checked that run (template in PLAYBOOK.md section 9).
 
+### Run of 2026-12-15 (run B, focus Encinitas and Cardiff)
+
+Light pass (run B). Positions from a web search API, approximate. rickyheidt.com did not appear for the Encinitas market, homes for sale or Cardiff queries.
+
+#### Caspersen Group (group 1, Compass), caspersengroup.com
+- Ranks for: "Encinitas housing market 2026" (May 2026 market post)
+- Sitemap: post sitemap 96 URLs, 33 new or updated since 2026-11-14, heavily Cardiff and Encinitas: "Cardiff by the Sea home prices and the true cost of owning" (2026-11-28), "homes for sale in Cardiff by the Sea, five districts explained" (2026-12-02), "how to sell a house in Cardiff by the Sea" (2026-12-06), "new construction homes in Encinitas" (2026-11-24), "where to live in North County coastal towns compared" (2026-11-22), and several "real estate agent in Cardiff" landing posts
+- Decision: close now on dated Cardiff and Encinitas market figures (done this run); backlog a Cardiff subsection or page (backlog 8) and a North County coastal towns comparison
+
+#### Amy Green (group 1), amygreenrealtor.com
+- Sitemap: 260 blog URLs (was 227 on 2026-11-15), 57 with lastmod since 2026-11-14, including Encinitas posts (Leucadia 2026-12-03, where is Encinitas 2026-12-11, retirement communities in Encinitas, Encinitas history, best real estate agent in Encinitas) and a Carlsbad cluster (housing market, HOA fees, property taxes, first time buyers, average rent) on 2026-12-01; also a Rancho Santa Fe 92067 vs 92127 list price post (2026-12-03)
+- Decision: watch; the Carlsbad cluster matters for the Carlsbad and Oceanside focus run
+
+#### ActiveRain agent monthly posts ("What's my Encinitas home worth")
+- Ranks for: Encinitas median price queries with monthly MLS based posts (latest seen August 2026)
+- Decision: ignore as a format; our dated GSDAR section now answers the same question
+
 ### Run of 2026-12-01 (run A, focus Poway)
 
 Poway queries are led by portals (Homes.com, Redfin, Zillow, Trulia), data sites (PropertyShark,

@@ -94,9 +94,12 @@ Note, 2026-11-01: unqualified "Del Mar" results mix in Del Mar in San Jose and D
 
 | Query | Intent | Our page | Our position | Top results (type) | PAA captured | Source | Last checked |
 |---|---|---|---|---|---|---|---|
-| Encinitas homes for sale | Buy | encinitas.html | | | | | |
-| Encinitas beach homes | Buy | encinitas.html | | | | | |
-| Encinitas short term rental rules | Rules | encinitas.html | | | | | |
+| Encinitas homes for sale | Buy | encinitas.html | Not in top 20 (web search, approximate) | Portals (Zillow, Redfin, Trulia, Homes.com) | | Web search | 2026-12-15 |
+| Encinitas beach homes | Buy | encinitas.html | Not checked | | | | |
+| Encinitas short term rental rules | Rules | encinitas.html | Not in top 20 (web search) | City of Encinitas pages, municipal code, Coastal Commission report | Now answered on page (FAQ) | Web search | 2026-12-15 |
+| Encinitas housing market 2026 median home price | Market | encinitas.html | Not in top 20 (web search) | Zillow, Houzeo, Redfin, Caspersen Group (agent, May 2026 report), ActiveRain agent monthly posts, AreaVibes; none showed a dated GSDAR 92024 figure | Median price, buyer or seller market now answered | Web search | 2026-12-15 |
+| Cardiff by the Sea homes for sale | Buy | encinitas.html | Not in top 20 (web search) | Homes.com, Redfin, Century 21, MLSListings | Cardiff 92007 figures now on page | Web search | 2026-12-15 |
+| encinitas neighborhoods | Living | encinitas.html | 58 (GSC, 1 impression) | | | GSC 2026-11-15 to 2026-12-12 | 2026-12-15 |
 
 ## Other areas
 
@@ -159,6 +162,47 @@ Source label: GA4.
 | Leads (thank-you.html or guide-download.html page views) | 0 | No form leads in the window |
 | Key events configured | thank_you, guide_download, phone_click, text_click, calendly_click, calendly_booked, all added 2026-11-08, counted once per event | thank_you and guide_download come from page views of thank-you.html and guide-download.html; the other four are sent by GTM-TD52K2JX; the template key events close_convert_lead, qualify_lead and purchase also exist and nothing on the site sends them |
 | Top pages by views | / 105, /index.html 39, about 13, listing 5, sales 5 | |
+
+## Search Console, Bing and Analytics, 2026-12-15
+
+Windows: current 2026-11-15 to 2026-12-12 (GA4 to 2026-12-14), prior 2026-10-18 to 2026-11-14. Read only.
+
+**GSC totals:** current 1 click, 540 impressions, CTR 0.19%, average position 64.5; prior 8 clicks, 205 impressions, 3.90%, 45.6. Desktop 0 / 401 / 68.5; mobile 1 / 131 / 51.0; tablet 0 / 8 / 82.5.
+
+| Query (GSC, current) | Impressions | Position | Prior impressions / position | Page |
+|---|---|---|---|---|
+| homes for sale in city heights | 53 | 46.1 | 7 / 68 | city-heights.html |
+| homes for sale in normal heights | 49 | 77.9 | 2 / 90.5 | normal-heights.html |
+| real estate normal heights | 47 | 89.8 | 8 / 82.5 | normal-heights.html |
+| real estate mission beach | 27 | 71.8 | none | mission-beach.html |
+| houses in mission beach | 25 | 85.0 | 8 / 97.9 | mission-beach.html |
+| homes for sale in mission beach | 20 | 80.5 | | mission-beach.html |
+| point loma realtor | 15 | 58.6 | | point-loma.html |
+| best suburbs near san diego | 6 | 19.0 | | relocation-guide.html |
+| what is my home worth san diego | 6 | 97.2 | 4 / 98 | home-value.html |
+| new homes rancho penasquitos | 5 | 76.4 | | rancho-penasquitos.html |
+
+| Page (GSC, current) | Clicks | Impressions | Position | Prior |
+|---|---|---|---|---|
+| normal-heights | 0 | 113 | 81.9 | 0 / 11 / 85.5 |
+| mission-beach | 0 | 82 | 77.8 | 0 / 9 / 97 |
+| city-heights | 0 | 60 | 47.2 | 0 / 10 / 54.9 |
+| downtown-san-diego | 0 | 36 | 70.3 | 0 / 22 / 75.0 |
+| neighborhoods | 0 | 23 | 56.4 | 0 / 17 / 57.5 |
+| point-loma | 0 | 19 | 60.3 | 0 / 2 / 70.5 |
+| relocation-guide | 0 | 18 | 49.2 | none |
+| home (/) | 0 | 15 | 7.0 | 3 / 41 / 5.5 |
+| 16046-summer-sage-rd | 0 | 15 | 17.7 | 4 / 45 / 8.6 |
+| la-jolla | 1 | 5 | 6.0 | |
+| solana-beach | 0 | 8 | 35 | |
+| encinitas | 0 | 2 | 34 | 0 / 1 / 27 |
+| carmel-valley | 0 | 2 | 60 | 1 / 2 / 36.5 |
+
+GSC sitemap: 47 submitted, 0 errors, last downloaded 2026-12-14. URL Inspection: encinitas (crawled 2026-12-11), carmel-valley (2026-12-08), city-heights (2026-11-13) all "Submitted and indexed".
+
+**Bing:** 0 clicks and 0 impressions every day 2026-10-22 to 2026-12-13; no query or page rows. Pages in index 10 (2026-11-14), 28 (2026-12-01), 44 (2026-12-12), 45 (2026-12-14). No crawl issues; crawl errors 0 since 2026-11-21. encinitas.html discovered and crawled 2026-11-22.
+
+**GA4 (hostName rickyheidt.com only):** current 51 sessions, 4 engaged; prior 137, 24 (prior also had 22 on 127.0.0.1, 3 localhost, 1 preview, excluded). Channels current: Direct 40 / 2, Organic Social 8 / 1, Referral 2 / 1 (Tag Assistant), Organic Search 1 / 0; prior Organic Search 14 / 12. Bot like zero engagement cities: 19 of 51 current (Council Bluffs 8, (not set) 7, Glenview 4), 93 of 137 prior; San Jose 4 / 0 current also looks automated. San Diego 7 / 3 current. No AI assistant or Bing referrals. Landing pages current: / 42 / 3, the listing 4 / 1, relocation-guide 2 / 0. Lead events: none of the six fired in the current window. Key events list unchanged (nine, including the six site events).
 
 ## Search Console, Bing and Analytics, 2026-12-01
 

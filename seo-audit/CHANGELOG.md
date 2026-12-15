@@ -3,6 +3,21 @@
 Newest first. Each automated run adds an entry: date, run type (A on the 1st, B on the 15th), focus
 area, pages changed, checker counts before and after, and the next focus area.
 
+## Run B, 2026-12-15
+- Focus area: 5, Encinitas and Cardiff.
+- Pages changed: encinitas.html (November 2026 GSDAR section for 92024 and Cardiff 92007, short term
+  rental section, three FAQs, description, dateModified, Updated line), carmel-valley.html (November
+  figures, lead driven deed restricted homes item and FAQ), del-mar.html, solana-beach.html,
+  rancho-santa-fe.html, poway.html and city-heights.html (November 2026 GSDAR figures everywhere,
+  Freddie Mac rate of December 10, description month, dateModified), llms.txt, sitemap.xml (seven
+  lastmod dates).
+- Checker: 0 errors, 3 warnings, 10 notes before and after.
+- Browser check blocked by the session's auto mode permission check, so the work was not pushed to
+  main or deployed; it is on the session branch for Ricky to review. Netlify: no active Composio
+  connection.
+- Report: `reports/2026-12-15.md`.
+- Next run: 2027-01-01, run A, focus area 6 (Carlsbad and Oceanside).
+
 ## Run A, 2026-12-01
 - Focus area: 4, Poway.
 - Pages changed: poway.html (October 2026 GSDAR market section for 92064, fire hazard zones and
