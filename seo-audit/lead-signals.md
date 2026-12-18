@@ -12,6 +12,41 @@ Rules for this file:
 
 None yet.
 
+## 2026-12-18 (Fri)
+
+Scope: 389 leads checked (own: Ricky's 300 most recently active; pond: newer team pond and other leads from the last 120 days); 44 were on Zillow or IDX in the last 14 days (own 14, pond 30), and 14 of them had San Diego County property events recorded in Follow Up Boss (own 5, pond 9). Events loaded for 44 of 44.
+
+Where they are looking (property events in each ZIP, last 14 days):
+- 92057 Oceanside (north): 2 (own 1, pond 1)
+- 92139 Paradise Hills: 2 (own 0, pond 2)
+- 92071 Santee: 1 (own 1, pond 0)
+- 92027 Escondido (east): 1 (own 1, pond 0)
+- 91942 La Mesa: 1 (own 1, pond 0)
+- 92064 Poway: 1 (own 1, pond 0)
+- 92130 Carmel Valley: 1 (own 1, pond 0)
+- 92105 City Heights: 1 (own 0, pond 1)
+- 92116 Normal Heights: 1 (own 0, pond 1)
+- 92084 Vista: 1 (own 0, pond 1)
+- 91913 Chula Vista (Otay Ranch): 1 (own 0, pond 1)
+- 92110 Morena and Bay Park: 1 (own 0, pond 1)
+
+What they want (San Diego County home events, last 14 days, views):
+- Price: under $500K 8 (own 3, pond 5); $500K to $750K 6 (own 2, pond 4); $750K to $1M 2 (own 1, pond 1); $1M to $1.5M 0 (own 0, pond 0); $1.5M to $2M 0 (own 0, pond 0); $2M plus 0 (own 0, pond 0)
+- Beds: 3 bed 4 (own 1, pond 3); 4 bed 2 (own 1, pond 1); 5 bed or more 0 (own 0, pond 0); 2 bed 8 (own 2, pond 6); lots or land 2 (own 2, pond 0); 1 bed 0 (own 0, pond 0)
+- People: buy only 14 (own 5, pond 9); rent only 0 (own 0, pond 0); both 0 (own 0, pond 0)
+
+Hottest patterns today:
+- A quiet night for new property events; recorded activity is mostly early December inquiries on condos and houses under $750K.
+- Lot and land interest (La Mesa and Poway) continues from one of Ricky's own leads.
+- One of Ricky's returning buyers keeps opening 3 bed houses around $700K in Santee (92071), extending the Santee pattern from earlier entries.
+
+Website (from the brief):
+- Analytics Dec 11 to Dec 17: 25 visitors and 25 visits (was 7), 1 engaged; 24 direct, 1 organic search; landing pages: home 20, Summer Sage listing page 2, relocation guide 2.
+- Search Console Dec 10 to Dec 16: 153 impressions (was 164), 1 click (was 1), average position 62 (was 66). Near page one: "mission valley ca condos for sale" at 7, "best suburbs near san diego" at 18.
+- Netlify forms: no new submissions since the Dec 16 contact form.
+
+Website idea shown on the brief: none
+
 ## 2026-12-17 (Thu)
 
 Scope: 388 leads checked (own: Ricky's 300 most recently active; pond: newer team pond and other leads from the last 120 days); 47 were on Zillow or IDX in the last 14 days (own 15, pond 32), and 17 of them had San Diego County property events recorded in Follow Up Boss (own 5, pond 12). Events loaded for 47 of 47.
@@ -80,7 +115,6 @@ Website (from the brief): GA Dec 9 to Dec 15: 27 visitors (was 6), 27 visits (wa
 
 Website idea shown on the brief: none
 
-
 ## 2026-12-15 (Tue)
 
 Scope: 388 leads checked (own: Ricky's 300 most recently active; pond: 97 more team pond and other leads from the last 120 days, some overlapping); 47 were on Zillow or IDX in the last 14 days (own 14, pond 33), and 18 of them had San Diego County property events recorded in Follow Up Boss (own 6, pond 12). All events loaded.
@@ -145,7 +179,6 @@ Website (from the brief): GA Dec 7 to Dec 13: 12 visitors (was 7), 12 visits (wa
 
 Website idea shown on the brief: none
 
-
 ## 2026-12-13 (Sun)
 
 Scope: 389 leads checked (own: Ricky's 300 most recently active; pond: 89 more team pond and other leads from the last 120 days); 48 were on Zillow or IDX in the last 14 days (own 14, pond 34), and 17 of them had San Diego County property events recorded in Follow Up Boss (own 6, pond 11). All events loaded. Own lead counts stay thin while Ricky's new Zillow leads are paused.
@@ -177,7 +210,6 @@ Hottest patterns today:
 Website (from the brief): GA4 Dec 6 to 12, 12 visitors (prior week 7), 12 visits (9), 0 engaged (2), Direct 10 and Organic Social 2 of 12 visits; Search Console Dec 5 to 11, 165 impressions (164), 1 click (0), average position 63.3 (62.2); most shown query 'homes for sale in city heights' at 44 on the City Heights page, 'homes for sale in normal heights' 14 impressions at 74; best striking distance query 'best suburbs near san diego' at 18 on the relocation guide; Netlify forms, one contact form submission Dec 12 with no lead email, none on home value or relocation guide.
 
 Website idea shown on the brief: none
-
 
 ## 2026-12-12 (Sat)
 
@@ -211,7 +243,6 @@ Website (from the brief): GA4 Dec 5 to 11, 13 visitors (prior week 6), 13 visits
 
 Website idea shown on the brief: none
 
-
 ## 2026-12-11 (Fri)
 
 Scope: 391 leads checked (own: Ricky's 300 most recently active; pond: 91 more team pond and other leads from the last 120 days); 48 were on Zillow or IDX in the last 14 days (own 14, pond 34), and 15 of them had San Diego County property events recorded in Follow Up Boss (own 5, pond 10). All events loaded. Ricky's new Zillow leads are still paused, so own lead counts stay thin.
@@ -243,7 +274,6 @@ Hottest patterns today:
 Website (from the brief): GA4 Dec 4 to 10, 7 visitors (prior week 5), 7 visits (7), 0 engaged (2), Organic Social 4 of 7 visits; Search Console Dec 3 to 9, 164 impressions (146), 1 click (0), average position 65.6 (62.7); best striking distance query 'best suburbs near san diego' at 18 on the relocation guide; Netlify forms, no new submissions since Dec 9.
 
 Website idea shown on the brief: none
-
 
 ## 2026-12-10 (Thu)
 
@@ -277,7 +307,6 @@ Website (from the brief): GA4 Dec 3 to 9, 5 visitors (prior week 4), 5 visits (6
 
 Website idea shown on the brief: none
 
-
 ## 2026-12-09 (Wed)
 
 Scope: 388 leads checked (own: Ricky's 300 most recently active; pond: 88 more team pond and other leads from the last 120 days); 48 were on Zillow or IDX in the last 14 days (own 15, pond 33), and 12 of them had San Diego County property events recorded in Follow Up Boss (own 5, pond 7). Follow Up Boss still records few property events, so these counts are thin; weigh them lightly.
@@ -308,7 +337,6 @@ Website (from the brief): GA4 Dec 2 to 8, 6 visitors (prior week 2), 6 visits (4
 
 Website idea shown on the brief: none
 
-
 ## 2026-12-08 (Tue)
 
 Scope: 392 leads checked (own: Ricky's 300 most recently active; pond: 102 team pond and other leads from the last 120 days, some overlap); 50 were on Zillow or IDX in the last 14 days (own 18, pond 32), and 12 of them had San Diego County property events recorded in Follow Up Boss (own 6, pond 6). Follow Up Boss still records few property events, so these counts are thin; weigh them lightly.
@@ -338,7 +366,6 @@ Hottest patterns today:
 Website (from the brief): GA4 Dec 1 to 7, 7 visitors (prior week 3), 7 visits (5), 2 engaged (1), Organic Social 4 of 7 visits; Search Console Nov 30 to Dec 6, 169 impressions (124), 0 clicks, average position 62.5 (69.7); best striking distance query 'best suburbs near san diego' at 18.3 on the relocation guide; Netlify forms, no new submissions since 2026-12-02.
 
 Website idea shown on the brief: none
-
 
 ## 2026-12-07 (Mon)
 
@@ -373,7 +400,6 @@ Website (from the brief):
 
 Website idea shown on the brief: none
 
-
 ## 2026-12-06 (Sun)
 
 Scope: 295 leads checked (own: Ricky's 200 most recently active; pond: 95 team pond and other leads from the last 120 days); 51 were on Zillow or IDX in the last 14 days (own 17, pond 34), and 12 of them had San Diego County property events recorded in Follow Up Boss (own 5, pond 7). Follow Up Boss still records few property events, so these counts are thin; weigh them lightly.
@@ -407,7 +433,6 @@ Website (from the brief):
 
 Website idea shown on the brief: none
 
-
 ## 2026-12-05 (Sat)
 
 Scope: 301 leads checked (own: Ricky's 200 most recently active; pond: 101 team pond and other leads from the last 120 days); 48 were on Zillow or IDX in the last 14 days (own 15, pond 33), and 10 of them had San Diego County property events recorded in Follow Up Boss (own 3, pond 7). Follow Up Boss again recorded few property events, so these counts are thin; weigh them lightly.
@@ -438,7 +463,6 @@ Website (from the brief):
 - Netlify: no new form submissions since Wed Dec 2; no home value or relocation guide submissions.
 
 Website idea shown on the brief: none
-
 
 ## 2026-12-04 (Fri)
 
@@ -472,7 +496,6 @@ Website (from the brief):
 
 Website idea shown on the brief: none
 
-
 ## 2026-12-03 (Thu)
 
 Scope: 296 leads checked (own: Ricky's 200 most recently active; pond: 96 team pond leads from the last 120 days); 48 were on Zillow or IDX in the last 14 days (own 14, pond 34), and 8 of them had San Diego County property events recorded in Follow Up Boss (own 2, pond 6). Follow Up Boss again recorded few property events, so these counts are thin; weigh them lightly.
@@ -503,7 +526,6 @@ Website (from the brief):
 - Netlify: one contact form submission Wed Dec 2, 8:30 AM, not readable; no home value or relocation guide submissions.
 
 Website idea shown on the brief: none
-
 
 ## 2026-12-02 (Wed)
 
@@ -539,7 +561,6 @@ Website (from the brief):
 
 Website idea shown on the brief: none
 
-
 ## 2026-12-01 (Tue)
 
 Scope: 394 leads checked (own: Ricky's 300 most recently active; pond: 94 team pond leads from the last 120 days); 44 browsed San Diego County homes in the last 14 days (own 12, pond 32).
@@ -574,7 +595,6 @@ Website (from the brief):
 - Netlify: no new form submissions since Sun Nov 29.
 
 Website idea shown on the brief: none
-
 
 ## 2026-11-30 (Mon)
 
