@@ -12,6 +12,41 @@ Rules for this file:
 
 None yet.
 
+## 2026-12-19 (Sat)
+
+Scope: 388 leads checked (own: Ricky's 300 most recently active; pond: newer team pond and other leads from the last 120 days); 43 were on Zillow or IDX in the last 14 days (own 14, pond 29), and 15 of them had San Diego County property events recorded in Follow Up Boss (own 5, pond 10). Events loaded for 43 of 43.
+
+Where they are looking (property events in each ZIP, last 14 days):
+- 92057 Oceanside (north): 2 (own 1, pond 1)
+- 92064 Poway: 2 (own 1, pond 1)
+- 92139 Paradise Hills: 2 (own 0, pond 2)
+- 92071 Santee: 1 (own 1, pond 0)
+- 92027 Escondido (east): 1 (own 1, pond 0)
+- 91942 La Mesa: 1 (own 1, pond 0)
+- 92130 Carmel Valley: 1 (own 1, pond 0)
+- 92105 City Heights: 1 (own 0, pond 1)
+- 92116 Normal Heights: 1 (own 0, pond 1)
+- 92084 Vista: 1 (own 0, pond 1)
+- 91913 Chula Vista (Otay Ranch): 1 (own 0, pond 1)
+- 92110 Morena and Bay Park: 1 (own 0, pond 1)
+
+What they want (San Diego County home events, last 14 days, views):
+- Price: under $500K 8 (own 3, pond 5); $500K to $750K 6 (own 2, pond 4); $750K to $1M 2 (own 1, pond 1); $1M to $1.5M 0 (own 0, pond 0); $1.5M to $2M 0 (own 0, pond 0); $2M plus 0 (own 0, pond 0)
+- Beds: 3 bed 4 (own 1, pond 3); 4 bed 2 (own 1, pond 1); 5 bed or more 0 (own 0, pond 0); 2 bed 8 (own 2, pond 6); lots or land 2 (own 2, pond 0); 1 bed 0 (own 0, pond 0)
+- People: buy only 14 (own 5, pond 9); rent only 0 (own 0, pond 0); both 0 (own 0, pond 0)
+
+Hottest patterns today:
+- A team pond buyer moved from La Mesa 3 bed condos (about $650K to $690K) up to a Poway 3 bed house near $800K, with a virtual tour overnight; Poway (92064) now shows interest from both Ricky's leads and the pond.
+- One of Ricky's own out of state buyers is back on La Mesa homes after 14 quiet days, planning a visit in early 2027; La Mesa interest from Ricky's own leads continues.
+- One of Ricky's own leads keeps viewing 3 bed rentals in South San Diego around $3,400; rentals are not in the for sale counts above.
+
+Website (from the brief):
+- Analytics Dec 12 to Dec 18: 18 visitors and 19 visits (was 13 and 13), 1 engaged; 18 direct, 1 organic search; landing pages: home 18, relocation guide 1.
+- Search Console Dec 11 to Dec 17: 148 impressions (was 153), 1 click (was 1), average position 61 (was 67). Near page one: "mission valley ca condos for sale" at 7.
+- Netlify forms: one new contact form submission on Dec 18, no lead email (unreadable here).
+
+Website idea shown on the brief: none
+
 ## 2026-12-18 (Fri)
 
 Scope: 389 leads checked (own: Ricky's 300 most recently active; pond: newer team pond and other leads from the last 120 days); 44 were on Zillow or IDX in the last 14 days (own 14, pond 30), and 14 of them had San Diego County property events recorded in Follow Up Boss (own 5, pond 9). Events loaded for 44 of 44.
