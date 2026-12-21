@@ -12,6 +12,32 @@ Rules for this file:
 
 None yet.
 
+## 2026-12-21 (Mon)
+
+Scope: 388 leads checked (own: Ricky's 300 most recently active; pond: newer team pond and other leads from the last 120 days); 38 were on Zillow or IDX in the last 14 days (own 13, pond 25), and 9 of them had San Diego County property events recorded in Follow Up Boss (own 3, pond 6). Events loaded for 38 of 38.
+
+Where they are looking (property events in each ZIP, last 14 days):
+- 92130 Carmel Valley: 2 (own 1, pond 1)
+- 92064 Poway: 2 (own 1, pond 1)
+- 92040 Lakeside: 2 (own 0, pond 2)
+- 92139 Paradise Hills: 2 (own 0, pond 2)
+- 92057 Oceanside (north): 1 (own 1, pond 0)
+- 91942 La Mesa: 1 (own 1, pond 0)
+- 92105 City Heights: 1 (own 0, pond 1)
+- 92116 Normal Heights: 1 (own 0, pond 1)
+- 92026 Escondido (north): 1 (own 0, pond 1)
+
+What they want (views of San Diego County homes, last 14 days):
+- Price: under $500K 9 (own 3, pond 6); $500K to $750K 2 (own 1, pond 1); $750K to $1M 2 (own 0, pond 2); $1M plus 0
+- Beds: 2 bed 9 (own 2, pond 7); 3 bed 2 (own 0, pond 2); lots or land 2 (own 2, pond 0)
+- Buy only 9 people (own 3, pond 6); rent only 0; both 0
+
+Hottest patterns today: a quiet Christmas week Monday. Activity is thin and mostly lower priced 2 bed condos and townhomes. One Del Mar owner viewed a home value report (seller interest in 92014). One active buyer viewed Bay Area homes (out of area). No area stood out across Ricky's own leads.
+
+Website (from the brief): 18 visitors and 19 visits (Dec 14 to 20, was 12 and 12), 1 engaged visit, 0 new form submissions. 28 days: 40 visitors (was 127). Search Console Dec 13 to 19: 157 impressions (was 157), 1 click, average position 56 (was 62). Bing: no data.
+
+Website idea shown on the brief: none
+
 ## 2026-12-20 (Sun)
 
 Scope: 388 leads checked (own: Ricky's 300 most recently active; pond: newer team pond and other leads from the last 120 days); 40 were on Zillow or IDX in the last 14 days (own 12, pond 28), and 10 of them had San Diego County property events recorded in Follow Up Boss (own 3, pond 7). Events loaded for 40 of 40.
