@@ -12,6 +12,31 @@ Rules for this file:
 
 None yet.
 
+## 2026-12-22 (Tue)
+
+Scope: 388 leads checked (own: Ricky's 300 most recently active; pond: newer team pond and other leads from the last 120 days); 38 were on Zillow or IDX in the last 14 days (own 12, pond 26), and 7 of them had San Diego County property events recorded in Follow Up Boss (own 2, pond 5). Events loaded for 38 of 38.
+
+Where they are looking (property events in each ZIP, last 14 days):
+- 92064 Poway: 2 (own 1, pond 1)
+- 92040 Lakeside: 2 (own 0, pond 2)
+- 92057 Oceanside (north): 1 (own 1, pond 0)
+- 91942 La Mesa: 1 (own 1, pond 0)
+- 92105 City Heights: 1 (own 0, pond 1)
+- 92116 Normal Heights: 1 (own 0, pond 1)
+- 92139 Paradise Hills: 1 (own 0, pond 1)
+- 92130 Carmel Valley: 1 (own 0, pond 1)
+
+What they want (views of San Diego County homes, last 14 days):
+- Price: under $500K 6 (own 2, pond 4); $500K to $750K 2 (own 1, pond 1); $750K to $1M 2 (own 0, pond 2); $1M to $1.5M 0; $1.5M to $2M 0; $2M plus 0
+- Beds: 3 bed 1 (own 0, pond 1); 4 bed 0; 5 bed or more 0; 2 bed 7 (own 1, pond 6); lots or land 2 (own 2, pond 0); 1 bed 0
+- Buy only 7 people (own 2, pond 5); rent only 0 (own 0, pond 0); both 0 (own 0, pond 0)
+
+Hottest patterns today: a quiet Christmas week Tuesday. Activity stays thin and mostly lower priced 2 bed condos and townhomes, plus two lot inquiries in Poway and La Mesa. One active buyer kept viewing Bay Area homes (out of area). No area stood out across Ricky's own leads.
+
+Website (from the brief): 10 visitors and 11 visits (Dec 15 to 21, was 24 and 24), 1 engaged visit, 1 new contact form submission (Dec 22, no lead email). Search Console Dec 14 to 20: 164 impressions (was 156), 1 click, average position 53 (was 63). Bing: 1 impression.
+
+Website idea shown on the brief: none
+
 ## 2026-12-21 (Mon)
 
 Scope: 388 leads checked (own: Ricky's 300 most recently active; pond: newer team pond and other leads from the last 120 days); 38 were on Zillow or IDX in the last 14 days (own 13, pond 25), and 9 of them had San Diego County property events recorded in Follow Up Boss (own 3, pond 6). Events loaded for 38 of 38.
