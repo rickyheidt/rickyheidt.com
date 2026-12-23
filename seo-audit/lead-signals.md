@@ -12,6 +12,37 @@ Rules for this file:
 
 None yet.
 
+## 2026-12-23 (Wed)
+
+Scope: 397 leads checked (own: Ricky's 300 most recently active; pond: 97 newer team pond and other leads from the last 120 days); 39 were on Zillow or IDX in the last 14 days (own 12, pond 27), and 7 of them had San Diego County property events recorded in Follow Up Boss (own 2, pond 5).
+
+Where they are looking (views, last 14 days):
+- 92064 Poway: 2 (own 1, pond 1)
+- 92040 Lakeside: 2 (own 0, pond 2)
+- 92057 Oceanside: 1 (own 1, pond 0)
+- 91942 La Mesa: 1 (own 1, pond 0)
+- 92105 City Heights: 1 (own 0, pond 1)
+- 92116 Normal Heights: 1 (own 0, pond 1)
+- 92139 Paradise Hills: 1 (own 0, pond 1)
+- 92130 Carmel Valley: 1 (own 0, pond 1)
+
+What they want:
+- Price bands (views of homes for sale): under $500K 6 (own 2, pond 4); $500K to $750K 2 (own 1, pond 1); $750K to $1M 2 (own 0, pond 2); $1M to $1.5M 0; $1.5M to $2M 0; $2M plus 0.
+- Beds (views): 2 bed 7 (own 1, pond 6); 3 bed 1 (own 0, pond 1); bed count not recorded 2 (own 2, pond 0).
+- People: buy only 7 (own 2, pond 5); rent only 0; both 0.
+
+Hottest patterns today:
+- East County condos and smaller homes (La Mesa, Lakeside, Spring Valley) keep drawing repeat views from pond buyers under $500K.
+- A University City 5 bedroom got a third look from one of Ricky's own buyers, and a La Mesa coming soon 3 bedroom drew a view from another (Zillow email, not in the counts above).
+- A pond buyer who toured homes in October started searching again around La Mesa, Spring Valley and Lakeside.
+- Holiday week: Follow Up Boss records few property events; counts are small.
+
+Website (from the brief):
+- Analytics 2026-12-16 to 2026-12-22: 8 visitors (was 27), 9 visits (was 27), 0 engaged visits (was 1), 0 new form submissions.
+- Search Console 2026-12-15 to 2026-12-21: shown 150 times (was 169), 0 clicks (was 1), average position about 51 (was about 63). Top: "homes for sale in normal heights" 16 times at about 84; "homes for sale in city heights" 14 times at about 44.
+
+Website idea shown on the brief: none
+
 ## 2026-12-22 (Tue)
 
 Scope: 388 leads checked (own: Ricky's 300 most recently active; pond: newer team pond and other leads from the last 120 days); 38 were on Zillow or IDX in the last 14 days (own 12, pond 26), and 7 of them had San Diego County property events recorded in Follow Up Boss (own 2, pond 5). Events loaded for 38 of 38.
