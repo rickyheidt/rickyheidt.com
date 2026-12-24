@@ -12,6 +12,37 @@ Rules for this file:
 
 None yet.
 
+## 2026-12-24 (Thu)
+
+Scope: 389 leads checked (own 300, pond 89); 35 on Zillow in the last 14 days (own 12, pond 23); 6 with San Diego County property events in the last 14 days (own 2, pond 4). Christmas Eve, very light API event data.
+
+Where they are looking (views and inquiries, last 14 days):
+- 92064 Poway: 2 (own 1, pond 1)
+- 92040 Lakeside: 2 (own 0, pond 2)
+- 92057 Oceanside: 1 (own 1, pond 0)
+- 92130 San Diego: 1 (own 0, pond 1)
+- 92139 San Diego: 1 (own 0, pond 1)
+- 92105 San Diego: 1 (own 0, pond 1)
+- 91942 La Mesa: 1 (own 1, pond 0)
+
+What they want:
+- under $500K: 6 views (own 2, pond 4)
+- $500K to $750K: 2 views (own 1, pond 1)
+- $750K to $1M: 1 views (own 0, pond 1)
+- 3 bed: 1 views (own 0, pond 1)
+- 2 bed: 6 views (own 1, pond 5)
+- lots or land: 2 views (own 2, pond 0)
+- Buy only: 6 people (own 2, pond 4); rent only: 0 (own 0, pond 0); both: 0 (own 0, pond 0)
+
+Hottest patterns today:
+- Holiday quiet: no new leads and no new inquiries; overnight browsing came mostly from pond renters and one bulk browser.
+- Entry level condos and townhomes under $500K (Lakeside, City Heights area) remain the most viewed price band among pond leads.
+- Own leads active this week lean to University City family homes and Escondido and La Mesa houses, per the brief; few showed up in API events today.
+
+Website (from the brief): GA4 Dec 17 to Dec 23: 6 users, 7 sessions, 0 engaged (was 28, 28, 1). Search Console Dec 16 to Dec 22: 167 impressions, 0 clicks, average position about 52 (was 163, 1, about 62). Netlify forms: no new submissions.
+
+Website idea shown on the brief: none
+
 ## 2026-12-23 (Wed)
 
 Scope: 397 leads checked (own: Ricky's 300 most recently active; pond: 97 newer team pond and other leads from the last 120 days); 39 were on Zillow or IDX in the last 14 days (own 12, pond 27), and 7 of them had San Diego County property events recorded in Follow Up Boss (own 2, pond 5).
