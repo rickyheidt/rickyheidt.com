@@ -12,6 +12,39 @@ Rules for this file:
 
 None yet.
 
+## 2026-12-25 (Fri)
+
+Scope: 389 leads checked (own 300, pond 89); 37 on Zillow in the last 14 days (own 12, pond 25); 7 with San Diego County property events in the last 14 days (own 2, pond 5). Christmas Day, very light API event data.
+
+Where they are looking (views and inquiries, last 14 days):
+- 92064 Poway: 2 (own 1, pond 1)
+- 92078 San Marcos: 2 (own 0, pond 2)
+- 92040 Lakeside: 2 (own 0, pond 2)
+- 92057 Oceanside: 1 (own 1, pond 0)
+- 91942 La Mesa: 1 (own 1, pond 0)
+- 92105 San Diego: 1 (own 0, pond 1)
+- 92139 San Diego: 1 (own 0, pond 1)
+- 92130 San Diego: 1 (own 0, pond 1)
+
+What they want:
+- under $500K: 8 views (own 2, pond 6)
+- $500K to $750K: 2 views (own 1, pond 1)
+- $750K to $1M: 1 views (own 0, pond 1)
+- $1M to $1.5M: 0; $1.5M to $2M: 0; $2M plus: 0
+- 3 bed: 3 views (own 0, pond 3)
+- 2 bed: 6 views (own 1, pond 5)
+- lots or land: 2 views (own 2, pond 0)
+- Buy only: 7 people (own 2, pond 5); rent only: 0 (own 0, pond 0); both: 0 (own 0, pond 0)
+
+Hottest patterns today:
+- Holiday quiet: no new leads and no new inquiries.
+- Entry level homes under $500K stay the most viewed band among pond leads, now including manufactured homes around San Marcos.
+- One own lead saved a North County (Vista) 3 bed in the $500K to $750K band, seen in Zillow's activity email rather than API events.
+
+Website (from the brief): GA4 Dec 18 to Dec 24: 6 users, 7 sessions, 0 engaged (was 25, 25, 1). Search Console Dec 17 to Dec 23: 187 impressions, 0 clicks, average position about 51 (was 153, 1, about 62). Netlify forms: no new submissions.
+
+Website idea shown on the brief: none
+
 ## 2026-12-24 (Thu)
 
 Scope: 389 leads checked (own 300, pond 89); 35 on Zillow in the last 14 days (own 12, pond 23); 6 with San Diego County property events in the last 14 days (own 2, pond 4). Christmas Eve, very light API event data.
